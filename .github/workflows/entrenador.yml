@@ -1,35 +1,50 @@
+# Guarda aquest fitxer com .github/workflows/entrenador.yml (substitueix l'anterior).
 name: Entrenador diari
 
 on:
   schedule:
-    - cron: "30 5 * * *"
+    - cron: "30 5 * * *"   # 05:30 UTC = 06:30 hivern / 07:30 estiu a Madrid
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   ajust:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Ajust diari
+      - name: Ajust diari (--apply escriu a Intervals.icu; lleva-ho per a només informe)
         env:
           ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
           ICU_API_KEY: ${{ secrets.ICU_API_KEY }}
-        run: python ajust_diari.py
+        run: python ajust_diari.py --apply
       - name: Dades per al panell
         env:
           ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
           ICU_API_KEY: ${{ secrets.ICU_API_KEY }}
         run: python exporta_dades.py
-      - name: Guardar dades.json
+      - name: Preparar la web
         run: |
-          git config user.name "entrenador"
-          git config user.email "entrenador@users.noreply.github.com"
-          git add dades.json
-          git diff --cached --quiet || git commit -m "dades del dia"
-          git push
+          mkdir _site
+          cp panell_entrenador.html _site/index.html
+          cp dades.json _site/dades.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publicar a GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
