@@ -1,0 +1,4650 @@
+[
+ {
+  "name": "What are Intervals?",
+  "folder": "Endurance",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 22
+ },
+ {
+  "name": "What are Training Zones?",
+  "folder": "Endurance",
+  "minutes": 31.5,
+  "duration": "31:30",
+  "tss": 22
+ },
+ {
+  "name": "Endurance with 30/30’s",
+  "folder": "Endurance",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 31
+ },
+ {
+  "name": "Base Miles #1",
+  "folder": "Endurance",
+  "minutes": 42.0,
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "name": "Cadence Changers #1",
+  "folder": "Endurance",
+  "minutes": 42.0,
+  "duration": "42:00",
+  "tss": 29
+ },
+ {
+  "name": "Cadence Changers With Sprints",
+  "folder": "Endurance",
+  "minutes": 42.9,
+  "duration": "42:51",
+  "tss": 36
+ },
+ {
+  "name": "Base Miles #3",
+  "folder": "Endurance",
+  "minutes": 43.8,
+  "duration": "43:50",
+  "tss": 34
+ },
+ {
+  "name": "Base Miles #2",
+  "folder": "Endurance",
+  "minutes": 44.6,
+  "duration": "44:35",
+  "tss": 33
+ },
+ {
+  "name": "Spiked Aerobic #1",
+  "folder": "Endurance",
+  "minutes": 45.0,
+  "duration": "45:00",
+  "tss": 42
+ },
+ {
+  "name": "Cadence Changers #2",
+  "folder": "Endurance",
+  "minutes": 48.0,
+  "duration": "48:00",
+  "tss": 34
+ },
+ {
+  "name": "Endurance #5",
+  "folder": "Endurance",
+  "minutes": 49.1,
+  "duration": "49:05",
+  "tss": 44
+ },
+ {
+  "name": "Endurance with 3 x 1min",
+  "folder": "Endurance",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 23
+ },
+ {
+  "name": "Endurance 8’s",
+  "folder": "Endurance",
+  "minutes": 51.0,
+  "duration": "51:00",
+  "tss": 41
+ },
+ {
+  "name": "Explosive Endurance 12’s",
+  "folder": "Endurance",
+  "minutes": 52.8,
+  "duration": "52:50",
+  "tss": 61
+ },
+ {
+  "name": "Aerobic Ramps",
+  "folder": "Endurance",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 45
+ },
+ {
+  "name": "Maintenance #2",
+  "folder": "Endurance",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 45
+ },
+ {
+  "name": "Endurance with 30sec Surges",
+  "folder": "Endurance",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 49
+ },
+ {
+  "name": "Lactate Fuel",
+  "folder": "Endurance",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 53
+ },
+ {
+  "name": "Aerobic Development",
+  "folder": "Endurance",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 46
+ },
+ {
+  "name": "Low Cadence Power",
+  "folder": "Endurance",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 46
+ },
+ {
+  "name": "Rolling Hills #1",
+  "folder": "Endurance",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 48
+ },
+ {
+  "name": "Maintenance #1",
+  "folder": "Endurance",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 57
+ },
+ {
+  "name": "Zone 2 with 6 x 1min",
+  "folder": "Endurance",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 57
+ },
+ {
+  "name": "Changing Landscapes",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 37
+ },
+ {
+  "name": "Endurance #7",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 45
+ },
+ {
+  "name": "Finding Your Flow",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 32
+ },
+ {
+  "name": "Leg Speed #1",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 54
+ },
+ {
+  "name": "Leg Speed #2",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 57
+ },
+ {
+  "name": "Mitochondria #12",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 77
+ },
+ {
+  "name": "Pacing #1",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 59
+ },
+ {
+  "name": "Winding Roads",
+  "folder": "Endurance",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 35
+ },
+ {
+  "name": "Rolling Hills #3",
+  "folder": "Endurance",
+  "minutes": 58.5,
+  "duration": "58:30",
+  "tss": 51
+ },
+ {
+  "name": "Zone 2 Endurance 30min",
+  "folder": "Endurance",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 43
+ },
+ {
+  "name": "Endurance #6",
+  "folder": "Endurance",
+  "minutes": 59.6,
+  "duration": "59:35",
+  "tss": 54
+ },
+ {
+  "name": "Aerobic 12’s #3",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "name": "Endurance #1",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 52
+ },
+ {
+  "name": "Intensive Aerobic Endurance",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 61
+ },
+ {
+  "name": "Mitochondria #1",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 65
+ },
+ {
+  "name": "Mitochondria #2",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 69
+ },
+ {
+  "name": "Mitochondria Maintenance #2",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 66
+ },
+ {
+  "name": "Season Base #1",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 70
+ },
+ {
+  "name": "Small Hills, Long Roads",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 40
+ },
+ {
+  "name": "Spiked Aerobic #2",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 55
+ },
+ {
+  "name": "Strength Endurance #1",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 50
+ },
+ {
+  "name": "The Long View",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 43
+ },
+ {
+  "name": "Zone 2 Endurance #1",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "name": "Zone 2 Endurance #2",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "name": "Zone 2 Steady State",
+  "folder": "Endurance",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 44
+ },
+ {
+  "name": "Endurance with 4 x 1min",
+  "folder": "Endurance",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 30
+ },
+ {
+  "name": "Low 60’s",
+  "folder": "Endurance",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 64
+ },
+ {
+  "name": "Mitochondria #6",
+  "folder": "Endurance",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 63
+ },
+ {
+  "name": "Aerobic 12’s #2",
+  "folder": "Endurance",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 56
+ },
+ {
+  "name": "Pacing #3",
+  "folder": "Endurance",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 63
+ },
+ {
+  "name": "Zone 2 Endurance 40min",
+  "folder": "Endurance",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 44
+ },
+ {
+  "name": "Endurance #2",
+  "folder": "Endurance",
+  "minutes": 62.5,
+  "duration": "01:02:30",
+  "tss": 53
+ },
+ {
+  "name": "A Steady Resolve",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 51
+ },
+ {
+  "name": "Aerobic 12’s #1",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 56
+ },
+ {
+  "name": "Endurance #4",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 61
+ },
+ {
+  "name": "Endurance 12’s #1",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 55
+ },
+ {
+  "name": "Mitochondria #8",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 69
+ },
+ {
+  "name": "Mitochondria Maintenance #1",
+  "folder": "Endurance",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 65
+ },
+ {
+  "name": "Strength Endurance #3",
+  "folder": "Endurance",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 57
+ },
+ {
+  "name": "Tri Endurance #3",
+  "folder": "Endurance",
+  "minutes": 64.1,
+  "duration": "01:04:06",
+  "tss": 56
+ },
+ {
+  "name": "Endurance #3",
+  "folder": "Endurance",
+  "minutes": 66.3,
+  "duration": "01:06:20",
+  "tss": 60
+ },
+ {
+  "name": "Season Base #2",
+  "folder": "Endurance",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 78
+ },
+ {
+  "name": "Mitochondria #11",
+  "folder": "Endurance",
+  "minutes": 68.0,
+  "duration": "01:08:00",
+  "tss": 84
+ },
+ {
+  "name": "Pacing #2",
+  "folder": "Endurance",
+  "minutes": 68.0,
+  "duration": "01:08:00",
+  "tss": 64
+ },
+ {
+  "name": "Split Cadence",
+  "folder": "Endurance",
+  "minutes": 69.7,
+  "duration": "01:09:40",
+  "tss": 51
+ },
+ {
+  "name": "Aerobic 15’s #1",
+  "folder": "Endurance",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "name": "Tri Endurance #4",
+  "folder": "Endurance",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 71
+ },
+ {
+  "name": "Endurance 12’s #2",
+  "folder": "Endurance",
+  "minutes": 71.0,
+  "duration": "01:11:00",
+  "tss": 62
+ },
+ {
+  "name": "Mitochondria #4",
+  "folder": "Endurance",
+  "minutes": 71.0,
+  "duration": "01:11:00",
+  "tss": 65
+ },
+ {
+  "name": "Mitochondria #5",
+  "folder": "Endurance",
+  "minutes": 71.0,
+  "duration": "01:11:00",
+  "tss": 69
+ },
+ {
+  "name": "Season Base #3",
+  "folder": "Endurance",
+  "minutes": 74.0,
+  "duration": "01:14:00",
+  "tss": 87
+ },
+ {
+  "name": "Mitochondria #7",
+  "folder": "Endurance",
+  "minutes": 78.0,
+  "duration": "01:18:00",
+  "tss": 78
+ },
+ {
+  "name": "Mitochondria #10",
+  "folder": "Endurance",
+  "minutes": 79.0,
+  "duration": "01:19:00",
+  "tss": 87
+ },
+ {
+  "name": "Mitochondria #3",
+  "folder": "Endurance",
+  "minutes": 81.0,
+  "duration": "01:21:00",
+  "tss": 66
+ },
+ {
+  "name": "Endurance #8",
+  "folder": "Endurance",
+  "minutes": 84.0,
+  "duration": "01:24:00",
+  "tss": 66
+ },
+ {
+  "name": "20sec + Endurance #1",
+  "folder": "Endurance",
+  "minutes": 84.2,
+  "duration": "01:24:10",
+  "tss": 31
+ },
+ {
+  "name": "30sec + Endurance #1",
+  "folder": "Endurance",
+  "minutes": 85.0,
+  "duration": "01:25:00",
+  "tss": 40
+ },
+ {
+  "name": "1min + Endurance …",
+  "folder": "Endurance",
+  "minutes": 87.5,
+  "duration": "01:27:30",
+  "tss": null
+ },
+ {
+  "name": "30sec + Endurance …",
+  "folder": "Endurance",
+  "minutes": 89.5,
+  "duration": "01:29:30",
+  "tss": null
+ },
+ {
+  "name": "90 Minute Endurance",
+  "folder": "Endurance",
+  "minutes": 90.0,
+  "duration": "01:30:00",
+  "tss": 70
+ },
+ {
+  "name": "Mitochondria #13",
+  "folder": "Endurance",
+  "minutes": 93.0,
+  "duration": "01:33:00",
+  "tss": 118
+ },
+ {
+  "name": "Tri Endurance #5",
+  "folder": "Endurance",
+  "minutes": 93.0,
+  "duration": "01:33:00",
+  "tss": 97
+ },
+ {
+  "name": "Mitochondria #9",
+  "folder": "Endurance",
+  "minutes": 98.0,
+  "duration": "01:38:00",
+  "tss": 100
+ },
+ {
+  "name": "Tri Endurance #7",
+  "folder": "Endurance",
+  "minutes": 98.0,
+  "duration": "01:38:00",
+  "tss": 108
+ },
+ {
+  "name": "Tri Endurance #6",
+  "folder": "Endurance",
+  "minutes": 108.0,
+  "duration": "01:48:00",
+  "tss": 115
+ },
+ {
+  "name": "Tri Endurance #2",
+  "folder": "Endurance",
+  "minutes": 109.0,
+  "duration": "01:49:00",
+  "tss": 105
+ },
+ {
+  "name": "Tri Endurance #1",
+  "folder": "Endurance",
+  "minutes": 116.0,
+  "duration": "01:56:00",
+  "tss": 108
+ },
+ {
+  "name": "Climbing - Free ride.",
+  "folder": "Endurance",
+  "minutes": 120.0,
+  "duration": "02:00:00",
+  "tss": 0
+ },
+ {
+  "name": "Endurance + 10min Best Effort",
+  "folder": "Endurance",
+  "minutes": 120.0,
+  "duration": "02:00:00",
+  "tss": 44
+ },
+ {
+  "name": "Endurance with 6 x 30’s",
+  "folder": "Endurance",
+  "minutes": 120.0,
+  "duration": "02:00:00",
+  "tss": 56
+ },
+ {
+  "name": "Anaerobic Capacity into Sweetspot #1",
+  "folder": "Sweet Spot",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 34
+ },
+ {
+  "name": "Sweetspot Training",
+  "folder": "Sweet Spot",
+  "minutes": 41.0,
+  "duration": "41:00",
+  "tss": 34
+ },
+ {
+  "name": "What is Sweetspot Training?",
+  "folder": "Sweet Spot",
+  "minutes": 41.0,
+  "duration": "41:00",
+  "tss": 34
+ },
+ {
+  "name": "Stepped Intervals",
+  "folder": "Sweet Spot",
+  "minutes": 44.0,
+  "duration": "44:00",
+  "tss": 44
+ },
+ {
+  "name": "Sub Threshold XX #2",
+  "folder": "Sweet Spot",
+  "minutes": 48.0,
+  "duration": "48:00",
+  "tss": 64
+ },
+ {
+  "name": "Sub Threshold XX #1",
+  "folder": "Sweet Spot",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 64
+ },
+ {
+  "name": "Sweetspot #1",
+  "folder": "Sweet Spot",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 46
+ },
+ {
+  "name": "Hill Reps",
+  "folder": "Sweet Spot",
+  "minutes": 51.5,
+  "duration": "51:30",
+  "tss": 51
+ },
+ {
+  "name": "Sweetspot #3",
+  "folder": "Sweet Spot",
+  "minutes": 52.2,
+  "duration": "52:10",
+  "tss": 63
+ },
+ {
+  "name": "Lactate Fuel",
+  "folder": "Sweet Spot",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 53
+ },
+ {
+  "name": "Steady Climbing #1",
+  "folder": "Sweet Spot",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 51
+ },
+ {
+  "name": "Sub Threshold CX 2min",
+  "folder": "Sweet Spot",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 74
+ },
+ {
+  "name": "Sub Threshold #1",
+  "folder": "Sweet Spot",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 59
+ },
+ {
+  "name": "Sub Threshold #3",
+  "folder": "Sweet Spot",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 59
+ },
+ {
+  "name": "Sweet Spot 6",
+  "folder": "Sweet Spot",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 58
+ },
+ {
+  "name": "Sweetspot #2",
+  "folder": "Sweet Spot",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 53
+ },
+ {
+  "name": "Sweetspot 6 minute",
+  "folder": "Sweet Spot",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 58
+ },
+ {
+  "name": "Progressive Climb #1",
+  "folder": "Sweet Spot",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 60
+ },
+ {
+  "name": "Pyramid cadence efforts #1",
+  "folder": "Sweet Spot",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 51
+ },
+ {
+  "name": "Steady Climbing #3",
+  "folder": "Sweet Spot",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 61
+ },
+ {
+  "name": "30min Sub-Threshold",
+  "folder": "Sweet Spot",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 64
+ },
+ {
+  "name": "Explosive Climb",
+  "folder": "Sweet Spot",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 64
+ },
+ {
+  "name": "Steady Climbing #2",
+  "folder": "Sweet Spot",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 59
+ },
+ {
+  "name": "Sub Threshold #4",
+  "folder": "Sweet Spot",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 65
+ },
+ {
+  "name": "Depleting 20’s",
+  "folder": "Sweet Spot",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 62
+ },
+ {
+  "name": "Progressive 11min Climb",
+  "folder": "Sweet Spot",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 63
+ },
+ {
+  "name": "Sweetspot 20 minute",
+  "folder": "Sweet Spot",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 64
+ },
+ {
+  "name": "Anaerobic Capacity into Sweetspot #2",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 74
+ },
+ {
+  "name": "SFR Split Cadence #1",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 60
+ },
+ {
+  "name": "SFR Split Cadence #2",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "name": "Sweetspot #5",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "name": "Sweetspot #6",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "name": "Zone 2 with Capacity into Sweetspot",
+  "folder": "Sweet Spot",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "name": "Progressive Climb #2",
+  "folder": "Sweet Spot",
+  "minutes": 60.8,
+  "duration": "01:00:50",
+  "tss": 68
+ },
+ {
+  "name": "Crank Torque",
+  "folder": "Sweet Spot",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 62
+ },
+ {
+  "name": "Low Cadence Steps #1",
+  "folder": "Sweet Spot",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 61
+ },
+ {
+  "name": "AC + Sweetspot #1",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 90
+ },
+ {
+  "name": "AC + Sweetspot #2",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 92
+ },
+ {
+  "name": "Anaerobic Capacity with Sweetspot #1",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 91
+ },
+ {
+  "name": "Anaerobic Capacity with Sweetspot …",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 93
+ },
+ {
+  "name": "Higher and Faster",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 62
+ },
+ {
+  "name": "Sweet Spot 15",
+  "folder": "Sweet Spot",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 75
+ },
+ {
+  "name": "Sweetspot 12 minute",
+  "folder": "Sweet Spot",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 66
+ },
+ {
+  "name": "Sweetspot 15 minute",
+  "folder": "Sweet Spot",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 65
+ },
+ {
+  "name": "Anaerobic Capacity into Sweetspot #3",
+  "folder": "Sweet Spot",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 76
+ },
+ {
+  "name": "Anaerobic into Sweet Spot",
+  "folder": "Sweet Spot",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 78
+ },
+ {
+  "name": "Steady Climbing #4",
+  "folder": "Sweet Spot",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 73
+ },
+ {
+  "name": "Sub Threshold #2",
+  "folder": "Sweet Spot",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 68
+ },
+ {
+  "name": "Low Cadence Steps #2",
+  "folder": "Sweet Spot",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 66
+ },
+ {
+  "name": "Progressive zones climb #1",
+  "folder": "Sweet Spot",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 83
+ },
+ {
+  "name": "Pyramid cadence efforts #2",
+  "folder": "Sweet Spot",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 65
+ },
+ {
+  "name": "5min Neuromuscular",
+  "folder": "Sweet Spot",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 59
+ },
+ {
+  "name": "Lactate Clearance",
+  "folder": "Sweet Spot",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 65
+ },
+ {
+  "name": "Progressive 25min Climb",
+  "folder": "Sweet Spot",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 75
+ },
+ {
+  "name": "Sweetspot #4",
+  "folder": "Sweet Spot",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "name": "Intervals - What are they?",
+  "folder": "Tempo",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 22
+ },
+ {
+  "name": "Tempo with Accelerations #3",
+  "folder": "Tempo",
+  "minutes": 32.2,
+  "duration": "32:10",
+  "tss": 43
+ },
+ {
+  "name": "Tempo with 15sec surges",
+  "folder": "Tempo",
+  "minutes": 40.0,
+  "duration": "40:00",
+  "tss": 39
+ },
+ {
+  "name": "15min Varied Tempo #1",
+  "folder": "Tempo",
+  "minutes": 48.3,
+  "duration": "48:20",
+  "tss": 45
+ },
+ {
+  "name": "Hill Reps",
+  "folder": "Tempo",
+  "minutes": 51.5,
+  "duration": "51:30",
+  "tss": 51
+ },
+ {
+  "name": "Tempo #1",
+  "folder": "Tempo",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 48
+ },
+ {
+  "name": "Tempo with Accelerations #1",
+  "folder": "Tempo",
+  "minutes": 52.2,
+  "duration": "52:10",
+  "tss": 63
+ },
+ {
+  "name": "Tempo #7",
+  "folder": "Tempo",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 54
+ },
+ {
+  "name": "Tempo #2",
+  "folder": "Tempo",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 51
+ },
+ {
+  "name": "Tempo #5",
+  "folder": "Tempo",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 55
+ },
+ {
+  "name": "Tempo #8",
+  "folder": "Tempo",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 53
+ },
+ {
+  "name": "Tempo with 30sec spike #1",
+  "folder": "Tempo",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 57
+ },
+ {
+  "name": "40min Tempo w/15sec surge",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 71
+ },
+ {
+  "name": "Descending Tempo #1",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 57
+ },
+ {
+  "name": "Explosive Power into Tempo #1",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 57
+ },
+ {
+  "name": "High Torque Hills #1",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 53
+ },
+ {
+  "name": "Tempo w/15sec Accelerations",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 69
+ },
+ {
+  "name": "Tempo-Surges #6",
+  "folder": "Tempo",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 73
+ },
+ {
+  "name": "Through the Zones #1",
+  "folder": "Tempo",
+  "minutes": 55.3,
+  "duration": "55:20",
+  "tss": 64
+ },
+ {
+  "name": "Low Cadence Power #1",
+  "folder": "Tempo",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 46
+ },
+ {
+  "name": "Low Cadence Power #2",
+  "folder": "Tempo",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 50
+ },
+ {
+  "name": "Strength Tempo #1",
+  "folder": "Tempo",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 51
+ },
+ {
+  "name": "Strength Tempo #4",
+  "folder": "Tempo",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 58
+ },
+ {
+  "name": "Tempo with Target rpm #1",
+  "folder": "Tempo",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 56
+ },
+ {
+  "name": "Strength Tempo #2",
+  "folder": "Tempo",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 58
+ },
+ {
+  "name": "Explosive Power into Tempo #2",
+  "folder": "Tempo",
+  "minutes": 56.8,
+  "duration": "56:45",
+  "tss": 60
+ },
+ {
+  "name": "Explosive power into Z3",
+  "folder": "Tempo",
+  "minutes": 56.8,
+  "duration": "56:45",
+  "tss": 60
+ },
+ {
+  "name": "Tri Tempo #1",
+  "folder": "Tempo",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 59
+ },
+ {
+  "name": "Zone 2 with 30sec Spiked Tempo",
+  "folder": "Tempo",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 40
+ },
+ {
+  "name": "Endurance w/Sprints into Zone 3 (a)",
+  "folder": "Tempo",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 40
+ },
+ {
+  "name": "Muscular Endurance #1",
+  "folder": "Tempo",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 48
+ },
+ {
+  "name": "Pacing #1",
+  "folder": "Tempo",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 59
+ },
+ {
+  "name": "Rolling Tempo #1",
+  "folder": "Tempo",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 51
+ },
+ {
+  "name": "Strength Tempo / 15sec sprint #1",
+  "folder": "Tempo",
+  "minutes": 58.5,
+  "duration": "58:30",
+  "tss": 62
+ },
+ {
+  "name": "Strength Tempo / 15sec sprint #2 …",
+  "folder": "Tempo",
+  "minutes": 58.5,
+  "duration": "58:30",
+  "tss": 62
+ },
+ {
+  "name": "Tempo, Intensive Zone 6 #2",
+  "folder": "Tempo",
+  "minutes": 58.8,
+  "duration": "58:45",
+  "tss": 85
+ },
+ {
+  "name": "Torque Changers #1",
+  "folder": "Tempo",
+  "minutes": 59.0,
+  "duration": "58:57",
+  "tss": 64
+ },
+ {
+  "name": "Tempo with Accelerations #2",
+  "folder": "Tempo",
+  "minutes": 59.2,
+  "duration": "59:10",
+  "tss": 70
+ },
+ {
+  "name": "Tempo-Surges #1",
+  "folder": "Tempo",
+  "minutes": 59.3,
+  "duration": "59:20",
+  "tss": 55
+ },
+ {
+  "name": "15min Varied Tempo #2",
+  "folder": "Tempo",
+  "minutes": 59.8,
+  "duration": "59:45",
+  "tss": 61
+ },
+ {
+  "name": "15min Varied Tempo #3",
+  "folder": "Tempo",
+  "minutes": 59.8,
+  "duration": "59:45",
+  "tss": 72
+ },
+ {
+  "name": "High Torque Hills #2",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "name": "Hill Reps 2",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 61
+ },
+ {
+  "name": "Long Tempo Climb #2",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 64
+ },
+ {
+  "name": "Rolling Tempo #2",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "name": "Strength Endurance Rotations",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 59
+ },
+ {
+  "name": "Strength Endurance w/Sprints",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "name": "Tempo #4",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 62
+ },
+ {
+  "name": "Tempo with Finale!",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 68
+ },
+ {
+  "name": "Zone 3 Volume",
+  "folder": "Tempo",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 60
+ },
+ {
+  "name": "Low Cadence Power #4",
+  "folder": "Tempo",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 58
+ },
+ {
+  "name": "Tempo Climbing #1",
+  "folder": "Tempo",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 70
+ },
+ {
+  "name": "Tempo Climbing #2",
+  "folder": "Tempo",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 68
+ },
+ {
+  "name": "Endurance w/Sprints into Zone 3 (b)",
+  "folder": "Tempo",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 56
+ },
+ {
+  "name": "Long Tempo Climb #1",
+  "folder": "Tempo",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 62
+ },
+ {
+  "name": "Tempo with 2min Capacity",
+  "folder": "Tempo",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 67
+ },
+ {
+  "name": "Torque Changers #3",
+  "folder": "Tempo",
+  "minutes": 61.1,
+  "duration": "01:01:06",
+  "tss": 70
+ },
+ {
+  "name": "Strength Endurance w/20sec #2",
+  "folder": "Tempo",
+  "minutes": 61.3,
+  "duration": "01:01:20",
+  "tss": 49
+ },
+ {
+  "name": "Tempo into Sprints",
+  "folder": "Tempo",
+  "minutes": 61.3,
+  "duration": "01:01:20",
+  "tss": 74
+ },
+ {
+  "name": "Tempo-Surges #3",
+  "folder": "Tempo",
+  "minutes": 61.3,
+  "duration": "01:01:20",
+  "tss": 73
+ },
+ {
+  "name": "Low Cadence Power #3",
+  "folder": "Tempo",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 56
+ },
+ {
+  "name": "Pacing #3",
+  "folder": "Tempo",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 63
+ },
+ {
+  "name": "Rolling Tempo #3",
+  "folder": "Tempo",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 65
+ },
+ {
+  "name": "Tempo #3",
+  "folder": "Tempo",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 64
+ },
+ {
+  "name": "Tempo with 30sec spike #2",
+  "folder": "Tempo",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 68
+ },
+ {
+  "name": "Strength Endurance w/20sec #1",
+  "folder": "Tempo",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 49
+ },
+ {
+  "name": "Strength Tempo #3",
+  "folder": "Tempo",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 58
+ },
+ {
+  "name": "Tempo #6",
+  "folder": "Tempo",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 74
+ },
+ {
+  "name": "High Torque Hills #3",
+  "folder": "Tempo",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 58
+ },
+ {
+  "name": "Tempo-Surges #2",
+  "folder": "Tempo",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 68
+ },
+ {
+  "name": "Muscular Endurance #4",
+  "folder": "Tempo",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 59
+ },
+ {
+  "name": "Strength Tempo #6",
+  "folder": "Tempo",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 62
+ },
+ {
+  "name": "Tempo-Surges #5",
+  "folder": "Tempo",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 77
+ },
+ {
+  "name": "Muscular Endurance #2",
+  "folder": "Tempo",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 56
+ },
+ {
+  "name": "Rolling Tempo #4",
+  "folder": "Tempo",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 59
+ },
+ {
+  "name": "Tempo with Target rpm #2",
+  "folder": "Tempo",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 67
+ },
+ {
+  "name": "Tempo-Surges #4",
+  "folder": "Tempo",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 76
+ },
+ {
+  "name": "Depleting 20sec w/Tempo",
+  "folder": "Tempo",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 57
+ },
+ {
+  "name": "Strength Tempo #5",
+  "folder": "Tempo",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 65
+ },
+ {
+  "name": "Tempo #9",
+  "folder": "Tempo",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 73
+ },
+ {
+  "name": "Tempo, Intensive Zone 6 #1",
+  "folder": "Tempo",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 66
+ },
+ {
+  "name": "Torque Changers #2",
+  "folder": "Tempo",
+  "minutes": 67.1,
+  "duration": "01:07:06",
+  "tss": 77
+ },
+ {
+  "name": "Pacing #2",
+  "folder": "Tempo",
+  "minutes": 68.0,
+  "duration": "01:08:00",
+  "tss": 64
+ },
+ {
+  "name": "Strength Endurance #1",
+  "folder": "Tempo",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 57
+ },
+ {
+  "name": "Strength Endurance #2",
+  "folder": "Tempo",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 57
+ },
+ {
+  "name": "Strength Endurance w/20sec …",
+  "folder": "Tempo",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 56
+ },
+ {
+  "name": "Tempo with Target rpm #3",
+  "folder": "Tempo",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 71
+ },
+ {
+  "name": "Muscular Endurance #3",
+  "folder": "Tempo",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "name": "Tempo #10",
+  "folder": "Tempo",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "name": "Tri Tempo #3",
+  "folder": "Tempo",
+  "minutes": 71.0,
+  "duration": "01:11:00",
+  "tss": 71
+ },
+ {
+  "name": "Tempo #11",
+  "folder": "Tempo",
+  "minutes": 76.0,
+  "duration": "01:16:00",
+  "tss": 68
+ },
+ {
+  "name": "Rolling Tempo #5",
+  "folder": "Tempo",
+  "minutes": 79.0,
+  "duration": "01:19:00",
+  "tss": 73
+ },
+ {
+  "name": "Strength Endurance #3",
+  "folder": "Tempo",
+  "minutes": 79.0,
+  "duration": "01:19:00",
+  "tss": 68
+ },
+ {
+  "name": "Strength Tempo #7",
+  "folder": "Tempo",
+  "minutes": 79.0,
+  "duration": "01:19:00",
+  "tss": 76
+ },
+ {
+  "name": "Depleting Session #1",
+  "folder": "Tempo",
+  "minutes": 80.0,
+  "duration": "01:20:00",
+  "tss": 73
+ },
+ {
+  "name": "Tri Tempo #2",
+  "folder": "Tempo",
+  "minutes": 82.0,
+  "duration": "01:22:00",
+  "tss": 85
+ },
+ {
+  "name": "Depleting Session #2",
+  "folder": "Tempo",
+  "minutes": 92.0,
+  "duration": "01:32:00",
+  "tss": 85
+ },
+ {
+  "name": "Tri Tempo #5",
+  "folder": "Tempo",
+  "minutes": 92.0,
+  "duration": "01:32:00",
+  "tss": 98
+ },
+ {
+  "name": "Tri Tempo #4",
+  "folder": "Tempo",
+  "minutes": 97.7,
+  "duration": "01:37:40",
+  "tss": 119
+ },
+ {
+  "name": "Depleting Session #3",
+  "folder": "Tempo",
+  "minutes": 100.0,
+  "duration": "01:40:00",
+  "tss": 93
+ },
+ {
+  "name": "Intervals - What are they?",
+  "folder": "Threshold",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 22
+ },
+ {
+  "name": "Zone 2 into Threshold",
+  "folder": "Threshold",
+  "minutes": 36.0,
+  "duration": "36:00",
+  "tss": 37
+ },
+ {
+  "name": "Targeting FTP",
+  "folder": "Threshold",
+  "minutes": 40.0,
+  "duration": "40:00",
+  "tss": 38
+ },
+ {
+  "name": "Stepping up",
+  "folder": "Threshold",
+  "minutes": 44.0,
+  "duration": "44:00",
+  "tss": 44
+ },
+ {
+  "name": "High Intensity 5min",
+  "folder": "Threshold",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 68
+ },
+ {
+  "name": "Climbing Fartlek #1",
+  "folder": "Threshold",
+  "minutes": 51.0,
+  "duration": "51:00",
+  "tss": 60
+ },
+ {
+  "name": "Climbing Sustained",
+  "folder": "Threshold",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 50
+ },
+ {
+  "name": "Climbing Sustained Threshold #1",
+  "folder": "Threshold",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 50
+ },
+ {
+  "name": "8min Rolling TT",
+  "folder": "Threshold",
+  "minutes": 52.5,
+  "duration": "52:30",
+  "tss": 61
+ },
+ {
+  "name": "40/20's into FTP #1",
+  "folder": "Threshold",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 64
+ },
+ {
+  "name": "Climbing Fartlek #3",
+  "folder": "Threshold",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 69
+ },
+ {
+  "name": "Rolling Pressure Over Unders",
+  "folder": "Threshold",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 65
+ },
+ {
+  "name": "Cruise Intervals #1",
+  "folder": "Threshold",
+  "minutes": 54.5,
+  "duration": "54:30",
+  "tss": 61
+ },
+ {
+  "name": "Explosive power into Z4",
+  "folder": "Threshold",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 65
+ },
+ {
+  "name": "The Engine Builder 2 x 15min",
+  "folder": "Threshold",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 68
+ },
+ {
+  "name": "10min Best effort!",
+  "folder": "Threshold",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 45
+ },
+ {
+  "name": "Race Attacks #1",
+  "folder": "Threshold",
+  "minutes": 56.3,
+  "duration": "56:20",
+  "tss": 88
+ },
+ {
+  "name": "Explosive Power, flat 10",
+  "folder": "Threshold",
+  "minutes": 56.4,
+  "duration": "56:25",
+  "tss": 60
+ },
+ {
+  "name": "Lactate shuttle #2",
+  "folder": "Threshold",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 70
+ },
+ {
+  "name": "Micro into Threshold",
+  "folder": "Threshold",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 66
+ },
+ {
+  "name": "Threshold block #2",
+  "folder": "Threshold",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 70
+ },
+ {
+  "name": "40/20's into Threshold",
+  "folder": "Threshold",
+  "minutes": 57.3,
+  "duration": "57:20",
+  "tss": 68
+ },
+ {
+  "name": "Threshold #1",
+  "folder": "Threshold",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 67
+ },
+ {
+  "name": "Threshold #4",
+  "folder": "Threshold",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 65
+ },
+ {
+  "name": "Threshold 15",
+  "folder": "Threshold",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 71
+ },
+ {
+  "name": "Threshold Development #2",
+  "folder": "Threshold",
+  "minutes": 58.2,
+  "duration": "58:10",
+  "tss": 69
+ },
+ {
+  "name": "Hard Starts #1",
+  "folder": "Threshold",
+  "minutes": 58.5,
+  "duration": "58:30",
+  "tss": 72
+ },
+ {
+  "name": "Explosive Power / Climb 5",
+  "folder": "Threshold",
+  "minutes": 58.6,
+  "duration": "58:38",
+  "tss": 73
+ },
+ {
+  "name": "Explosive Climb #1",
+  "folder": "Threshold",
+  "minutes": 58.7,
+  "duration": "58:40",
+  "tss": 66
+ },
+ {
+  "name": "10min Ramps",
+  "folder": "Threshold",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 63
+ },
+ {
+  "name": "Climbing Sustained Threshold",
+  "folder": "Threshold",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 82
+ },
+ {
+  "name": "Cruise Intervals #4",
+  "folder": "Threshold",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 77
+ },
+ {
+  "name": "Lactate Threshold #2",
+  "folder": "Threshold",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 61
+ },
+ {
+  "name": "Threshold #3",
+  "folder": "Threshold",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 72
+ },
+ {
+  "name": "Climbing Fartlek #2",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 74
+ },
+ {
+  "name": "Intensive Aerobic",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 61
+ },
+ {
+  "name": "Rolling Stage",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 73
+ },
+ {
+  "name": "TT Speed #4",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 65
+ },
+ {
+  "name": "TT Steps",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 60
+ },
+ {
+  "name": "Threshold Pushing #1",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 68
+ },
+ {
+  "name": "Threshold into all-out!",
+  "folder": "Threshold",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 66
+ },
+ {
+  "name": "Cruise Intervals #2",
+  "folder": "Threshold",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 71
+ },
+ {
+  "name": "Position, Position!",
+  "folder": "Threshold",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 70
+ },
+ {
+  "name": "Hill Climb",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 78
+ },
+ {
+  "name": "Hills #1",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 54
+ },
+ {
+  "name": "Lactate Threshold #1",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 60
+ },
+ {
+  "name": "Lactate shuttle #1",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 76
+ },
+ {
+  "name": "Race Pace #1",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 76
+ },
+ {
+  "name": "Threshold 20",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 79
+ },
+ {
+  "name": "Zone 2 with Threshold #1",
+  "folder": "Threshold",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 40
+ },
+ {
+  "name": "Cruise Intervals #3",
+  "folder": "Threshold",
+  "minutes": 61.5,
+  "duration": "01:01:30",
+  "tss": 76
+ },
+ {
+  "name": "13min Progressive Climb",
+  "folder": "Threshold",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 71
+ },
+ {
+  "name": "Cruise Intervals #5",
+  "folder": "Threshold",
+  "minutes": 63.8,
+  "duration": "01:03:45",
+  "tss": 82
+ },
+ {
+  "name": "TT Speed #2",
+  "folder": "Threshold",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 66
+ },
+ {
+  "name": "TT Speed #3,",
+  "folder": "Threshold",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 71
+ },
+ {
+  "name": "Threshold #6",
+  "folder": "Threshold",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 81
+ },
+ {
+  "name": "Threshold Power #1",
+  "folder": "Threshold",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 78
+ },
+ {
+  "name": "Rolling Hills #2",
+  "folder": "Threshold",
+  "minutes": 64.3,
+  "duration": "01:04:20",
+  "tss": 91
+ },
+ {
+  "name": "5 minute strength #1",
+  "folder": "Threshold",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 56
+ },
+ {
+  "name": "TT Speed #1",
+  "folder": "Threshold",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 64
+ },
+ {
+  "name": "Climbing Threshold #2",
+  "folder": "Threshold",
+  "minutes": 65.2,
+  "duration": "01:05:15",
+  "tss": 74
+ },
+ {
+  "name": "Climbing Threshold #4",
+  "folder": "Threshold",
+  "minutes": 65.5,
+  "duration": "01:05:30",
+  "tss": 74
+ },
+ {
+  "name": "Pushing and Pulling #1",
+  "folder": "Threshold",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 74
+ },
+ {
+  "name": "Threshold #2",
+  "folder": "Threshold",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 85
+ },
+ {
+  "name": "Threshold Pushing #2",
+  "folder": "Threshold",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 77
+ },
+ {
+  "name": "Race Pace #2",
+  "folder": "Threshold",
+  "minutes": 66.8,
+  "duration": "01:06:45",
+  "tss": 87
+ },
+ {
+  "name": "Climbing Threshold #1",
+  "folder": "Threshold",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 71
+ },
+ {
+  "name": "Climbing Threshold #3",
+  "folder": "Threshold",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 74
+ },
+ {
+  "name": "Progressive 26min Climb",
+  "folder": "Threshold",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 82
+ },
+ {
+  "name": "12min Over-Under's",
+  "folder": "Threshold",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 70
+ },
+ {
+  "name": "Race Pace #3",
+  "folder": "Threshold",
+  "minutes": 71.0,
+  "duration": "01:11:00",
+  "tss": 93
+ },
+ {
+  "name": "Pushing and Pulling #2",
+  "folder": "Threshold",
+  "minutes": 72.0,
+  "duration": "01:12:00",
+  "tss": 82
+ },
+ {
+  "name": "Threshold Pushing #3",
+  "folder": "Threshold",
+  "minutes": 72.0,
+  "duration": "01:12:00",
+  "tss": 86
+ },
+ {
+  "name": "TT Power #2",
+  "folder": "Threshold",
+  "minutes": 72.5,
+  "duration": "01:12:30",
+  "tss": 88
+ },
+ {
+  "name": "Race Pace #4",
+  "folder": "Threshold",
+  "minutes": 74.8,
+  "duration": "01:14:45",
+  "tss": 101
+ },
+ {
+  "name": "5 minute strength #2",
+  "folder": "Threshold",
+  "minutes": 75.0,
+  "duration": "01:15:00",
+  "tss": 67
+ },
+ {
+  "name": "11min Intensive Aerobic",
+  "folder": "Threshold",
+  "minutes": 77.0,
+  "duration": "01:17:00",
+  "tss": 88
+ },
+ {
+  "name": "4min FTP #1",
+  "folder": "Threshold",
+  "minutes": 77.0,
+  "duration": "01:17:00",
+  "tss": 70
+ },
+ {
+  "name": "Climbing Sustained Threshold",
+  "folder": "Threshold",
+  "minutes": 80.0,
+  "duration": "01:20:00",
+  "tss": 91
+ },
+ {
+  "name": "Race Pace #5",
+  "folder": "Threshold",
+  "minutes": 81.0,
+  "duration": "01:21:00",
+  "tss": 111
+ },
+ {
+  "name": "4min FTP #2",
+  "folder": "Threshold",
+  "minutes": 82.5,
+  "duration": "01:22:30",
+  "tss": 82
+ },
+ {
+  "name": "Race Pace #6",
+  "folder": "Threshold",
+  "minutes": 82.8,
+  "duration": "01:22:45",
+  "tss": 115
+ },
+ {
+  "name": "4min FTP #3",
+  "folder": "Threshold",
+  "minutes": 83.5,
+  "duration": "01:23:30",
+  "tss": 93
+ },
+ {
+  "name": "22min Intensive Aerobic",
+  "folder": "Threshold",
+  "minutes": 88.0,
+  "duration": "01:28:00",
+  "tss": 111
+ },
+ {
+  "name": "4min FTP #4",
+  "folder": "Threshold",
+  "minutes": 89.0,
+  "duration": "01:29:00",
+  "tss": 100
+ },
+ {
+  "name": "Intensive Aerobic 3x18min",
+  "folder": "Threshold",
+  "minutes": 89.0,
+  "duration": "01:29:00",
+  "tss": 108
+ },
+ {
+  "name": "What is FTP?",
+  "folder": "Threshold",
+  "minutes": null,
+  "duration": "",
+  "tss": 31
+ },
+ {
+  "name": "Intermittent 30/15's #1",
+  "folder": "VO2 Max",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 27
+ },
+ {
+  "name": "Intermittent 30/15's #2",
+  "folder": "VO2 Max",
+  "minutes": 32.2,
+  "duration": "32:15",
+  "tss": 33
+ },
+ {
+  "name": "Prologue",
+  "folder": "VO2 Max",
+  "minutes": 33.7,
+  "duration": "33:40",
+  "tss": 36
+ },
+ {
+  "name": "Intermittent 30/15's #3",
+  "folder": "VO2 Max",
+  "minutes": 35.2,
+  "duration": "35:15",
+  "tss": 39
+ },
+ {
+  "name": "Zone 2 into Max Aerobic",
+  "folder": "VO2 Max",
+  "minutes": 38.0,
+  "duration": "38:00",
+  "tss": 36
+ },
+ {
+  "name": "VO2max!",
+  "folder": "VO2 Max",
+  "minutes": 39.5,
+  "duration": "39:30",
+  "tss": 38
+ },
+ {
+  "name": "The Not so gentle squeeze",
+  "folder": "VO2 Max",
+  "minutes": 43.5,
+  "duration": "43:30",
+  "tss": 82
+ },
+ {
+  "name": "40/20 Efforts",
+  "folder": "VO2 Max",
+  "minutes": 51.0,
+  "duration": "51:00",
+  "tss": 66
+ },
+ {
+  "name": "Controlled 30/30's #1",
+  "folder": "VO2 Max",
+  "minutes": 51.0,
+  "duration": "51:00",
+  "tss": 56
+ },
+ {
+  "name": "40/20's #1",
+  "folder": "VO2 Max",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 55
+ },
+ {
+  "name": "Escalating 3min VO2max",
+  "folder": "VO2 Max",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 60
+ },
+ {
+  "name": "VO2max 4min #1",
+  "folder": "VO2 Max",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 56
+ },
+ {
+  "name": "Stepped down VO2max",
+  "folder": "VO2 Max",
+  "minutes": 54.9,
+  "duration": "54:55",
+  "tss": 70
+ },
+ {
+  "name": "4min Best effort!",
+  "folder": "VO2 Max",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 46
+ },
+ {
+  "name": "Sprint/MAP/Sprint",
+  "folder": "VO2 Max",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 78
+ },
+ {
+  "name": "Zone 2 into 30/15’s",
+  "folder": "VO2 Max",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 55
+ },
+ {
+  "name": "4min 30/30's",
+  "folder": "VO2 Max",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 58
+ },
+ {
+  "name": "Depleting 4's",
+  "folder": "VO2 Max",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 65
+ },
+ {
+  "name": "VO2max Descending",
+  "folder": "VO2 Max",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 73
+ },
+ {
+  "name": "VO2max Increase #1",
+  "folder": "VO2 Max",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 75
+ },
+ {
+  "name": "40/20's #2",
+  "folder": "VO2 Max",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 72
+ },
+ {
+  "name": "VO2max 3min #2",
+  "folder": "VO2 Max",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 66
+ },
+ {
+  "name": "Controlled 30/30's #2",
+  "folder": "VO2 Max",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 69
+ },
+ {
+  "name": "VO2max 4min #2",
+  "folder": "VO2 Max",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 65
+ },
+ {
+  "name": "Supra-Threshold into VO2 #1",
+  "folder": "VO2 Max",
+  "minutes": 59.5,
+  "duration": "59:30",
+  "tss": 65
+ },
+ {
+  "name": "VO2max #2",
+  "folder": "VO2 Max",
+  "minutes": 59.8,
+  "duration": "59:45",
+  "tss": 63
+ },
+ {
+  "name": "5min 30/30's",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 50
+ },
+ {
+  "name": "6min Best effort!",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 59
+ },
+ {
+  "name": "Classic and Cruel Russian Steps b…",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 72
+ },
+ {
+  "name": "Max Aerobic Declining",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 68
+ },
+ {
+  "name": "Micro-VO2 #1",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 71
+ },
+ {
+  "name": "Short Climb Race Simulation",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 82
+ },
+ {
+  "name": "VO2max Climbing #1",
+  "folder": "VO2 Max",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 68
+ },
+ {
+  "name": "VO2max #1",
+  "folder": "VO2 Max",
+  "minutes": 60.2,
+  "duration": "01:00:10",
+  "tss": 64
+ },
+ {
+  "name": "VO2max #6",
+  "folder": "VO2 Max",
+  "minutes": 60.5,
+  "duration": "01:00:30",
+  "tss": 75
+ },
+ {
+  "name": "Milano-Sanremo",
+  "folder": "VO2 Max",
+  "minutes": 60.9,
+  "duration": "01:00:55",
+  "tss": 59
+ },
+ {
+  "name": "Max Aerobic Climb #3",
+  "folder": "VO2 Max",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 70
+ },
+ {
+  "name": "VO2 Launch Lets Go",
+  "folder": "VO2 Max",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 74
+ },
+ {
+  "name": "VO2max Declining 6min",
+  "folder": "VO2 Max",
+  "minutes": 61.5,
+  "duration": "01:01:30",
+  "tss": 81
+ },
+ {
+  "name": "5min Max Aerobic",
+  "folder": "VO2 Max",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 75
+ },
+ {
+  "name": "Max Aerobic #5",
+  "folder": "VO2 Max",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 72
+ },
+ {
+  "name": "VO2max #5",
+  "folder": "VO2 Max",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 72
+ },
+ {
+  "name": "VO2max Extending Climbs",
+  "folder": "VO2 Max",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 82
+ },
+ {
+  "name": "6min 30/30's",
+  "folder": "VO2 Max",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 54
+ },
+ {
+  "name": "Micro-VO2 #2",
+  "folder": "VO2 Max",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 76
+ },
+ {
+  "name": "Supra-Threshold #1",
+  "folder": "VO2 Max",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 74
+ },
+ {
+  "name": "VO2max Climbing #3",
+  "folder": "VO2 Max",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 77
+ },
+ {
+  "name": "Supra-Threshold into VO2 #2",
+  "folder": "VO2 Max",
+  "minutes": 63.2,
+  "duration": "01:03:15",
+  "tss": 70
+ },
+ {
+  "name": "Supra-Threshold #2",
+  "folder": "VO2 Max",
+  "minutes": 63.7,
+  "duration": "01:03:40",
+  "tss": 79
+ },
+ {
+  "name": "Low Cadence, Reloaded #1",
+  "folder": "VO2 Max",
+  "minutes": 63.9,
+  "duration": "01:03:55",
+  "tss": 76
+ },
+ {
+  "name": "7min 30/30's",
+  "folder": "VO2 Max",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 59
+ },
+ {
+  "name": "Low Cadence, Reloaded #2",
+  "folder": "VO2 Max",
+  "minutes": 65.9,
+  "duration": "01:05:55",
+  "tss": 82
+ },
+ {
+  "name": "Pushing and Pulling #1",
+  "folder": "VO2 Max",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 74
+ },
+ {
+  "name": "VO2max #4",
+  "folder": "VO2 Max",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 82
+ },
+ {
+  "name": "8min 30/30's",
+  "folder": "VO2 Max",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 67
+ },
+ {
+  "name": "VO2max 5min #1",
+  "folder": "VO2 Max",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 76
+ },
+ {
+  "name": "Relentless",
+  "folder": "VO2 Max",
+  "minutes": 67.3,
+  "duration": "01:07:20",
+  "tss": 101
+ },
+ {
+  "name": "VO2max 3min & 2min",
+  "folder": "VO2 Max",
+  "minutes": 69.0,
+  "duration": "01:09:00",
+  "tss": 82
+ },
+ {
+  "name": "Max Aerobic Climb #1",
+  "folder": "VO2 Max",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 81
+ },
+ {
+  "name": "Over Ones",
+  "folder": "VO2 Max",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 93
+ },
+ {
+  "name": "VO2max 3min #1",
+  "folder": "VO2 Max",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 74
+ },
+ {
+  "name": "Pushing and Pulling #2",
+  "folder": "VO2 Max",
+  "minutes": 72.0,
+  "duration": "01:12:00",
+  "tss": 82
+ },
+ {
+  "name": "12min 30/30's #2",
+  "folder": "VO2 Max",
+  "minutes": 74.0,
+  "duration": "01:14:00",
+  "tss": 82
+ },
+ {
+  "name": "VO2max Climbing #2",
+  "folder": "VO2 Max",
+  "minutes": 80.0,
+  "duration": "01:20:00",
+  "tss": 90
+ },
+ {
+  "name": "16min 30/30's #1",
+  "folder": "VO2 Max",
+  "minutes": 86.0,
+  "duration": "01:26:00",
+  "tss": 100
+ },
+ {
+  "name": "3min Max Aerobic Power",
+  "folder": "VO2 Max",
+  "minutes": 93.0,
+  "duration": "01:33:00",
+  "tss": 92
+ },
+ {
+  "name": "Low Cadence, Reloaded #…",
+  "folder": "VO2 Max",
+  "minutes": null,
+  "duration": "",
+  "tss": 85
+ },
+ {
+  "name": "2min Anaerobic Capacity",
+  "folder": "Anaerobic",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 30
+ },
+ {
+  "name": "Into the Red!",
+  "folder": "Anaerobic",
+  "minutes": 44.0,
+  "duration": "44:00",
+  "tss": 33
+ },
+ {
+  "name": "Endurance with 30sec Max",
+  "folder": "Anaerobic",
+  "minutes": 51.5,
+  "duration": "51:30",
+  "tss": 38
+ },
+ {
+  "name": "30/30's Anaerobic #1",
+  "folder": "Anaerobic",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 52
+ },
+ {
+  "name": "Anaerobic Capacity into VO2",
+  "folder": "Anaerobic",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 81
+ },
+ {
+  "name": "Extensive Anaerobic 50sec #1",
+  "folder": "Anaerobic",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 50
+ },
+ {
+  "name": "Zone 2 into Race",
+  "folder": "Anaerobic",
+  "minutes": 52.7,
+  "duration": "52:40",
+  "tss": 64
+ },
+ {
+  "name": "Zone 2 into 2min Anaerobic",
+  "folder": "Anaerobic",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 45
+ },
+ {
+  "name": "Anaerobic Capacity 1min & 2min",
+  "folder": "Anaerobic",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 67
+ },
+ {
+  "name": "Descending Anaerobic",
+  "folder": "Anaerobic",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 55
+ },
+ {
+  "name": "Lactate Tolerance #1",
+  "folder": "Anaerobic",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 61
+ },
+ {
+  "name": "Low 30's #1",
+  "folder": "Anaerobic",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 46
+ },
+ {
+  "name": "Race simulation #2",
+  "folder": "Anaerobic",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 65
+ },
+ {
+  "name": "Anaerobic Intensive 30sec #2",
+  "folder": "Anaerobic",
+  "minutes": 55.5,
+  "duration": "55:30",
+  "tss": 60
+ },
+ {
+  "name": "Intensive Capacity #1",
+  "folder": "Anaerobic",
+  "minutes": 55.5,
+  "duration": "55:30",
+  "tss": 75
+ },
+ {
+  "name": "Power Intervals #1",
+  "folder": "Anaerobic",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 88
+ },
+ {
+  "name": "Spin up #1",
+  "folder": "Anaerobic",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 58
+ },
+ {
+  "name": "Anaerobic Intensive 25sec",
+  "folder": "Anaerobic",
+  "minutes": 56.1,
+  "duration": "56:05",
+  "tss": 58
+ },
+ {
+  "name": "Anaerobic Intensive x 3 #1",
+  "folder": "Anaerobic",
+  "minutes": 56.3,
+  "duration": "56:20",
+  "tss": 41
+ },
+ {
+  "name": "Race Attacks #1",
+  "folder": "Anaerobic",
+  "minutes": 56.3,
+  "duration": "56:20",
+  "tss": 88
+ },
+ {
+  "name": "Anaerobic Intensive 30sec #1",
+  "folder": "Anaerobic",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 73
+ },
+ {
+  "name": "Increasing Anaerobic Capacity",
+  "folder": "Anaerobic",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 70
+ },
+ {
+  "name": "Extensive Anaerobic 50sec #2",
+  "folder": "Anaerobic",
+  "minutes": 56.8,
+  "duration": "56:50",
+  "tss": 58
+ },
+ {
+  "name": "Extensive Anaerobic 6 x 1min",
+  "folder": "Anaerobic",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 78
+ },
+ {
+  "name": "HIIT 45sec #1",
+  "folder": "Anaerobic",
+  "minutes": 57.0,
+  "duration": "57:00",
+  "tss": 81
+ },
+ {
+  "name": "Extensive Anaerobic 45sec",
+  "folder": "Anaerobic",
+  "minutes": 57.5,
+  "duration": "57:30",
+  "tss": 51
+ },
+ {
+  "name": "4min Power Duration #2",
+  "folder": "Anaerobic",
+  "minutes": 57.7,
+  "duration": "57:40",
+  "tss": 63
+ },
+ {
+  "name": "Anaerobic 10 #1",
+  "folder": "Anaerobic",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 53
+ },
+ {
+  "name": "Anaerobic 8 #1",
+  "folder": "Anaerobic",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 51
+ },
+ {
+  "name": "Anaerobic Capacity Maintenance #1",
+  "folder": "Anaerobic",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 67
+ },
+ {
+  "name": "Power Intervals #3",
+  "folder": "Anaerobic",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 99
+ },
+ {
+  "name": "Anaerobic Endurance #1",
+  "folder": "Anaerobic",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 61
+ },
+ {
+  "name": "Intensive Capacity #2",
+  "folder": "Anaerobic",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 83
+ },
+ {
+  "name": "Power Intervals #2",
+  "folder": "Anaerobic",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 82
+ },
+ {
+  "name": "Spin up #2",
+  "folder": "Anaerobic",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 63
+ },
+ {
+  "name": "Race simulation #1",
+  "folder": "Anaerobic",
+  "minutes": 59.2,
+  "duration": "59:15",
+  "tss": 73
+ },
+ {
+  "name": "30/30's Anaerobic #2",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 64
+ },
+ {
+  "name": "Anaerobic Capacity #2",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 77
+ },
+ {
+  "name": "Anaerobic Capacity Hills #2",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "name": "Anaerobic Power Development",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 73
+ },
+ {
+  "name": "HIIT 45sec #2",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 85
+ },
+ {
+  "name": "Lactate Tolerance 3min",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 74
+ },
+ {
+  "name": "Peak 1 Minute Power",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "name": "Peak Power",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "name": "Spin up #3",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 65
+ },
+ {
+  "name": "Threshold into Anaerobic Capacity",
+  "folder": "Anaerobic",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 78
+ },
+ {
+  "name": "50sec Extensive Anaerobic #1",
+  "folder": "Anaerobic",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 54
+ },
+ {
+  "name": "Extensive Anaerobic 2min #1",
+  "folder": "Anaerobic",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 80
+ },
+ {
+  "name": "Anaerobic Intensive x 4 #1",
+  "folder": "Anaerobic",
+  "minutes": 61.3,
+  "duration": "01:01:20",
+  "tss": 45
+ },
+ {
+  "name": "Anaerobic 10 #2",
+  "folder": "Anaerobic",
+  "minutes": 61.8,
+  "duration": "01:01:46",
+  "tss": 56
+ },
+ {
+  "name": "Endurance with 10 Sprints",
+  "folder": "Anaerobic",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 47
+ },
+ {
+  "name": "Lactate Tolerance #2",
+  "folder": "Anaerobic",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 75
+ },
+ {
+  "name": "Anaerobic Intensive 45sec #2",
+  "folder": "Anaerobic",
+  "minutes": 62.5,
+  "duration": "01:02:30",
+  "tss": 107
+ },
+ {
+  "name": "Endurance with 15 Sprints",
+  "folder": "Anaerobic",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 68
+ },
+ {
+  "name": "Extensive Anaerobic Best 1mir",
+  "folder": "Anaerobic",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 69
+ },
+ {
+  "name": "Hard Starts #2",
+  "folder": "Anaerobic",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 77
+ },
+ {
+  "name": "Pure Strength #2",
+  "folder": "Anaerobic",
+  "minutes": 63.5,
+  "duration": "01:03:30",
+  "tss": 55
+ },
+ {
+  "name": "Anaerobic Intensive 30sec #3",
+  "folder": "Anaerobic",
+  "minutes": 64.0,
+  "duration": "01:04:00",
+  "tss": 84
+ },
+ {
+  "name": "Anaerobic Capacity #1",
+  "folder": "Anaerobic",
+  "minutes": 65.0,
+  "duration": "01:05:00",
+  "tss": 71
+ },
+ {
+  "name": "30/30's Anaerobic #4",
+  "folder": "Anaerobic",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 73
+ },
+ {
+  "name": "Extensive Anaerobic",
+  "folder": "Anaerobic",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 90
+ },
+ {
+  "name": "30/30's Anaerobic #3",
+  "folder": "Anaerobic",
+  "minutes": 68.0,
+  "duration": "01:08:00",
+  "tss": 74
+ },
+ {
+  "name": "Lactate Tolerance #3",
+  "folder": "Anaerobic",
+  "minutes": 68.0,
+  "duration": "01:08:00",
+  "tss": 76
+ },
+ {
+  "name": "Capacity Pyramid #1",
+  "folder": "Anaerobic",
+  "minutes": 70.0,
+  "duration": "01:10:00",
+  "tss": 83
+ },
+ {
+  "name": "Anaerobic Endurance #2",
+  "folder": "Anaerobic",
+  "minutes": 73.0,
+  "duration": "01:13:00",
+  "tss": 79
+ },
+ {
+  "name": "Cadence Changers With Sprints",
+  "folder": "Sprint",
+  "minutes": 42.9,
+  "duration": "42:51",
+  "tss": 36
+ },
+ {
+  "name": "Step Up Sprints",
+  "folder": "Sprint",
+  "minutes": 43.2,
+  "duration": "43:15",
+  "tss": 46
+ },
+ {
+  "name": "2uromuscular Power Surges #1",
+  "folder": "Sprint",
+  "minutes": 44.0,
+  "duration": "44:00",
+  "tss": 37
+ },
+ {
+  "name": "Power Starts",
+  "folder": "Sprint",
+  "minutes": 50.7,
+  "duration": "50:40",
+  "tss": 42
+ },
+ {
+  "name": "Accelerations #1",
+  "folder": "Sprint",
+  "minutes": 52.2,
+  "duration": "52:10",
+  "tss": 63
+ },
+ {
+  "name": "Sprint Starts",
+  "folder": "Sprint",
+  "minutes": 52.7,
+  "duration": "52:40",
+  "tss": 42
+ },
+ {
+  "name": "Intensive Pmax into Tempo",
+  "folder": "Sprint",
+  "minutes": 52.8,
+  "duration": "52:50",
+  "tss": 62
+ },
+ {
+  "name": "Climbing a nl",
+  "folder": "Sprint",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 55
+ },
+ {
+  "name": "Climbing into sprints",
+  "folder": "Sprint",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 55
+ },
+ {
+  "name": "Neuromuscular Power Surges #3",
+  "folder": "Sprint",
+  "minutes": 54.0,
+  "duration": "54:00",
+  "tss": 47
+ },
+ {
+  "name": "Power Technique #1",
+  "folder": "Sprint",
+  "minutes": 54.1,
+  "duration": "54:05",
+  "tss": 84
+ },
+ {
+  "name": "Power Technique #2",
+  "folder": "Sprint",
+  "minutes": 54.1,
+  "duration": "54:05",
+  "tss": 87
+ },
+ {
+  "name": "Sprint Technique #1",
+  "folder": "Sprint",
+  "minutes": 54.2,
+  "duration": "54:10",
+  "tss": 69
+ },
+ {
+  "name": "Phosphate 20",
+  "folder": "Sprint",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 57
+ },
+ {
+  "name": "Sprints - High Speed Start",
+  "folder": "Sprint",
+  "minutes": 55.0,
+  "duration": "55:00",
+  "tss": 30
+ },
+ {
+  "name": "25sec Intensive Anaerobic",
+  "folder": "Sprint",
+  "minutes": 55.1,
+  "duration": "55:05",
+  "tss": 44
+ },
+ {
+  "name": "Neuromuscular Power #1",
+  "folder": "Sprint",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 54
+ },
+ {
+  "name": "Sprints into Zone 4",
+  "folder": "Sprint",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 95
+ },
+ {
+  "name": "Sprint Capacity #1",
+  "folder": "Sprint",
+  "minutes": 56.3,
+  "duration": "56:17",
+  "tss": 74
+ },
+ {
+  "name": "Under One's",
+  "folder": "Sprint",
+  "minutes": 57.3,
+  "duration": "57:20",
+  "tss": 56
+ },
+ {
+  "name": "Sprint Technique #2",
+  "folder": "Sprint",
+  "minutes": 57.5,
+  "duration": "57:27",
+  "tss": 74
+ },
+ {
+  "name": "Phosphate 6",
+  "folder": "Sprint",
+  "minutes": 58.0,
+  "duration": "58:00",
+  "tss": 50
+ },
+ {
+  "name": "Best 20 Second Sprint!",
+  "folder": "Sprint",
+  "minutes": 58.3,
+  "duration": "58:20",
+  "tss": 43
+ },
+ {
+  "name": "Neuromuscular Power Surges #2",
+  "folder": "Sprint",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 49
+ },
+ {
+  "name": "Speed Sprints",
+  "folder": "Sprint",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 45
+ },
+ {
+  "name": "Sprint Lead Outs",
+  "folder": "Sprint",
+  "minutes": 59.0,
+  "duration": "59:00",
+  "tss": 75
+ },
+ {
+  "name": "Accelerations #2",
+  "folder": "Sprint",
+  "minutes": 59.3,
+  "duration": "59:20",
+  "tss": 47
+ },
+ {
+  "name": "Neuromuscular Power #3",
+  "folder": "Sprint",
+  "minutes": 59.8,
+  "duration": "59:50",
+  "tss": 60
+ },
+ {
+  "name": "Champs-Elysees",
+  "folder": "Sprint",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 74
+ },
+ {
+  "name": "Neuromuscular with AC #1",
+  "folder": "Sprint",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 81
+ },
+ {
+  "name": "Sprint Workout",
+  "folder": "Sprint",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 61
+ },
+ {
+  "name": "Strength Endurance w/Sprints",
+  "folder": "Sprint",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "name": "Sprints into Zone 3 #1",
+  "folder": "Sprint",
+  "minutes": 61.0,
+  "duration": "01:01:00",
+  "tss": 65
+ },
+ {
+  "name": "Tempo into Sprints",
+  "folder": "Sprint",
+  "minutes": 61.3,
+  "duration": "01:01:20",
+  "tss": 74
+ },
+ {
+  "name": "Intensive Pmax into Tempo #2",
+  "folder": "Sprint",
+  "minutes": 61.7,
+  "duration": "01:01:40",
+  "tss": 74
+ },
+ {
+  "name": "Endurance with 10 Sprints",
+  "folder": "Sprint",
+  "minutes": 62.0,
+  "duration": "01:02:00",
+  "tss": 47
+ },
+ {
+  "name": "Sprint Technique #3",
+  "folder": "Sprint",
+  "minutes": 62.6,
+  "duration": "01:02:34",
+  "tss": 80
+ },
+ {
+  "name": "Fatigued Sprints",
+  "folder": "Sprint",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 86
+ },
+ {
+  "name": "Long Sprints #1",
+  "folder": "Sprint",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 86
+ },
+ {
+  "name": "Long Sprints #2",
+  "folder": "Sprint",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 41
+ },
+ {
+  "name": "Peak Power!",
+  "folder": "Sprint",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 25
+ },
+ {
+  "name": "Sprints into Zone 3 #2",
+  "folder": "Sprint",
+  "minutes": 67.0,
+  "duration": "01:07:00",
+  "tss": 81
+ },
+ {
+  "name": "Push, Pull, Sprint!",
+  "folder": "Sprint",
+  "minutes": 73.5,
+  "duration": "01:13:30",
+  "tss": 82
+ },
+ {
+  "name": "Neuromuscular Power #2",
+  "folder": "Sprint",
+  "minutes": 75.0,
+  "duration": "01:15:00",
+  "tss": 75
+ },
+ {
+  "name": "Sprint Capacity #2",
+  "folder": "Sprint",
+  "minutes": null,
+  "duration": "",
+  "tss": 69
+ },
+ {
+  "name": "All I Need",
+  "folder": "Fast Fitness",
+  "minutes": 20.0,
+  "duration": "20:00",
+  "tss": 18
+ },
+ {
+  "name": "Darlin i, it hurts",
+  "folder": "Fast Fitness",
+  "minutes": 23.4,
+  "duration": "23:21",
+  "tss": 25
+ },
+ {
+  "name": "Give a little bit",
+  "folder": "Fast Fitness",
+  "minutes": 24.0,
+  "duration": "24:00",
+  "tss": 23
+ },
+ {
+  "name": "Before too long",
+  "folder": "Fast Fitness",
+  "minutes": 25.2,
+  "duration": "25:15",
+  "tss": 27
+ },
+ {
+  "name": "Easy money",
+  "folder": "Fast Fitness",
+  "minutes": 27.0,
+  "duration": "27:00",
+  "tss": 38
+ },
+ {
+  "name": "Hey you",
+  "folder": "Fast Fitness",
+  "minutes": 28.0,
+  "duration": "28:00",
+  "tss": 38
+ },
+ {
+  "name": "Ain't nobody but me",
+  "folder": "Fast Fitness",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 34
+ },
+ {
+  "name": "Helps me helps you",
+  "folder": "Fast Fitness",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 31
+ },
+ {
+  "name": "Unclaimed prize",
+  "folder": "Fast Fitness",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 37
+ },
+ {
+  "name": "Jangling Jack",
+  "folder": "Fast Fitness",
+  "minutes": 30.2,
+  "duration": "30:15",
+  "tss": 25
+ },
+ {
+  "name": "Another round",
+  "folder": "Fast Fitness",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 26
+ },
+ {
+  "name": "Easy does it",
+  "folder": "Fast Fitness",
+  "minutes": 31.7,
+  "duration": "31:40",
+  "tss": 35
+ },
+ {
+  "name": "Just a normal day",
+  "folder": "Fast Fitness",
+  "minutes": 32.5,
+  "duration": "32:30",
+  "tss": 34
+ },
+ {
+  "name": "Take a breath",
+  "folder": "Fast Fitness",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 45
+ },
+ {
+  "name": "Under pressure",
+  "folder": "Fast Fitness",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 26
+ },
+ {
+  "name": "Quiet",
+  "folder": "Fast Fitness",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 32
+ },
+ {
+  "name": "Can't carry on",
+  "folder": "Fast Fitness",
+  "minutes": 35.3,
+  "duration": "35:18",
+  "tss": 37
+ },
+ {
+  "name": "Best of you",
+  "folder": "Fast Fitness",
+  "minutes": 35.5,
+  "duration": "35:30",
+  "tss": 40
+ },
+ {
+  "name": "Lemon",
+  "folder": "Fast Fitness",
+  "minutes": 36.0,
+  "duration": "36:00",
+  "tss": 49
+ },
+ {
+  "name": "You know I'm right",
+  "folder": "Fast Fitness",
+  "minutes": 36.0,
+  "duration": "36:00",
+  "tss": 47
+ },
+ {
+  "name": "Interloper",
+  "folder": "Fast Fitness",
+  "minutes": 37.0,
+  "duration": "37:00",
+  "tss": 41
+ },
+ {
+  "name": "Second hander",
+  "folder": "Fast Fitness",
+  "minutes": 37.5,
+  "duration": "37:30",
+  "tss": 47
+ },
+ {
+  "name": "Now were getting somewhere",
+  "folder": "Fast Fitness",
+  "minutes": 37.7,
+  "duration": "37:40",
+  "tss": 42
+ },
+ {
+  "name": "Closedown",
+  "folder": "Fast Fitness",
+  "minutes": 38.0,
+  "duration": "38:00",
+  "tss": 42
+ },
+ {
+  "name": "Too much fun",
+  "folder": "Fast Fitness",
+  "minutes": 38.0,
+  "duration": "38:00",
+  "tss": 44
+ },
+ {
+  "name": "Retaliate",
+  "folder": "Fast Fitness",
+  "minutes": 38.3,
+  "duration": "38:20",
+  "tss": 36
+ },
+ {
+  "name": "Change",
+  "folder": "Fast Fitness",
+  "minutes": 40.0,
+  "duration": "40:00",
+  "tss": 56
+ },
+ {
+  "name": "Learning to fly",
+  "folder": "Fast Fitness",
+  "minutes": 41.2,
+  "duration": "41:15",
+  "tss": 34
+ },
+ {
+  "name": "Wait for me",
+  "folder": "Fast Fitness",
+  "minutes": 41.5,
+  "duration": "41:30",
+  "tss": 45
+ },
+ {
+  "name": "Quicksilver",
+  "folder": "Fast Fitness",
+  "minutes": 41.8,
+  "duration": "41:45",
+  "tss": 54
+ },
+ {
+  "name": "Details",
+  "folder": "Fast Fitness",
+  "minutes": 41.9,
+  "duration": "41:55",
+  "tss": 44
+ },
+ {
+  "name": "What must be done",
+  "folder": "Fast Fitness",
+  "minutes": 42.0,
+  "duration": "42:00",
+  "tss": 42
+ },
+ {
+  "name": "Grinding Halt",
+  "folder": "Fast Fitness",
+  "minutes": 42.2,
+  "duration": "42:13",
+  "tss": 57
+ },
+ {
+  "name": "Only the strong",
+  "folder": "Fast Fitness",
+  "minutes": 43.0,
+  "duration": "43:00",
+  "tss": 39
+ },
+ {
+  "name": "Keep talking",
+  "folder": "Fast Fitness",
+  "minutes": 43.5,
+  "duration": "43:30",
+  "tss": 56
+ },
+ {
+  "name": "Accuracy",
+  "folder": "Fast Fitness",
+  "minutes": 44.3,
+  "duration": "44:20",
+  "tss": 42
+ },
+ {
+  "name": "Last dance",
+  "folder": "Fast Fitness",
+  "minutes": 44.5,
+  "duration": "44:30",
+  "tss": 51
+ },
+ {
+  "name": "Prove yourself",
+  "folder": "Fast Fitness",
+  "minutes": 45.5,
+  "duration": "45:30",
+  "tss": 62
+ },
+ {
+  "name": "The kindness of strangers",
+  "folder": "Fast Fitness",
+  "minutes": 46.0,
+  "duration": "46:00",
+  "tss": 55
+ },
+ {
+  "name": "Pace is the trick",
+  "folder": "Fast Fitness",
+  "minutes": 46.3,
+  "duration": "46:20",
+  "tss": 70
+ },
+ {
+  "name": "Right on time",
+  "folder": "Fast Fitness",
+  "minutes": 47.5,
+  "duration": "47:30",
+  "tss": 53
+ },
+ {
+  "name": "Metal",
+  "folder": "Fast Fitness",
+  "minutes": 48.0,
+  "duration": "48:00",
+  "tss": 57
+ },
+ {
+  "name": "Push the sky away",
+  "folder": "Fast Fitness",
+  "minutes": 48.0,
+  "duration": "48:00",
+  "tss": 40
+ },
+ {
+  "name": "New morning",
+  "folder": "Fast Fitness",
+  "minutes": 49.0,
+  "duration": "49:00",
+  "tss": 42
+ },
+ {
+  "name": "Halo",
+  "folder": "Fast Fitness",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 60
+ },
+ {
+  "name": "Over and out",
+  "folder": "Fast Fitness",
+  "minutes": 51.7,
+  "duration": "51:40",
+  "tss": 72
+ },
+ {
+  "name": "Go Slowly",
+  "folder": "Fast Fitness",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 84
+ },
+ {
+  "name": "Mean to me",
+  "folder": "Fast Fitness",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 56
+ },
+ {
+  "name": "Shiver and shake",
+  "folder": "Fast Fitness",
+  "minutes": 53.5,
+  "duration": "53:30",
+  "tss": 56
+ },
+ {
+  "name": "Anaerobic Capacity into Sweetspot #1",
+  "folder": "Under 35 Min",
+  "minutes": 23.5,
+  "duration": "23:30",
+  "tss": 28
+ },
+ {
+  "name": "Anaerobic Capacity Hills #1",
+  "folder": "Under 35 Min",
+  "minutes": 24.5,
+  "duration": "24:30",
+  "tss": 29
+ },
+ {
+  "name": "40/20's into FTP #1",
+  "folder": "Under 35 Min",
+  "minutes": 25.0,
+  "duration": "25:00",
+  "tss": 31
+ },
+ {
+  "name": "Anaerobic Capacity #2",
+  "folder": "Under 35 Min",
+  "minutes": 27.0,
+  "duration": "27:00",
+  "tss": 41
+ },
+ {
+  "name": "Steady Climbing #1",
+  "folder": "Under 35 Min",
+  "minutes": 27.0,
+  "duration": "27:00",
+  "tss": 25
+ },
+ {
+  "name": "Threshold Block #1",
+  "folder": "Under 35 Min",
+  "minutes": 28.0,
+  "duration": "28:00",
+  "tss": 35
+ },
+ {
+  "name": "Lactate Clearance",
+  "folder": "Under 35 Min",
+  "minutes": 29.0,
+  "duration": "29:00",
+  "tss": 31
+ },
+ {
+  "name": "4min FTP #1",
+  "folder": "Under 35 Min",
+  "minutes": 30.0,
+  "duration": "30:00",
+  "tss": 36
+ },
+ {
+  "name": "30/15's #2",
+  "folder": "Under 35 Min",
+  "minutes": 30.2,
+  "duration": "30:15",
+  "tss": 33
+ },
+ {
+  "name": "30/15's #1",
+  "folder": "Under 35 Min",
+  "minutes": 30.5,
+  "duration": "30:30",
+  "tss": 32
+ },
+ {
+  "name": "Anaerobic Capacity #1",
+  "folder": "Under 35 Min",
+  "minutes": 30.5,
+  "duration": "30:30",
+  "tss": 39
+ },
+ {
+  "name": "Intensive Pmax into Tempo",
+  "folder": "Under 35 Min",
+  "minutes": 30.8,
+  "duration": "30:45",
+  "tss": 33
+ },
+ {
+  "name": "2min Capacity",
+  "folder": "Under 35 Min",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 29
+ },
+ {
+  "name": "40/20s #1",
+  "folder": "Under 35 Min",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 34
+ },
+ {
+  "name": "4min 3030's",
+  "folder": "Under 35 Min",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 31
+ },
+ {
+  "name": "Mitochondria #1",
+  "folder": "Under 35 Min",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 34
+ },
+ {
+  "name": "Sweetspot #1",
+  "folder": "Under 35 Min",
+  "minutes": 31.0,
+  "duration": "31:00",
+  "tss": 30
+ },
+ {
+  "name": "Endurance #2",
+  "folder": "Under 35 Min",
+  "minutes": 31.3,
+  "duration": "31:20",
+  "tss": 23
+ },
+ {
+  "name": "Power Intervals #1",
+  "folder": "Under 35 Min",
+  "minutes": 31.5,
+  "duration": "31:30",
+  "tss": 48
+ },
+ {
+  "name": "Through the Zones #2",
+  "folder": "Under 35 Min",
+  "minutes": 31.7,
+  "duration": "31:40",
+  "tss": 46
+ },
+ {
+  "name": "Cruise Intervals #1",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 38
+ },
+ {
+  "name": "Descending Anaerobic",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 34
+ },
+ {
+  "name": "Lactate Threshold #1",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 31
+ },
+ {
+  "name": "Lactate Tolerance #1",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 42
+ },
+ {
+  "name": "Pacing #1",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 34
+ },
+ {
+  "name": "Sprints into Zone 4",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 43
+ },
+ {
+  "name": "Sub Threshold #2",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 38
+ },
+ {
+  "name": "VO2max x 3min",
+  "folder": "Under 35 Min",
+  "minutes": 32.0,
+  "duration": "32:00",
+  "tss": 33
+ },
+ {
+  "name": "Endurance #3",
+  "folder": "Under 35 Min",
+  "minutes": 32.3,
+  "duration": "32:20",
+  "tss": 29
+ },
+ {
+  "name": "Depleting 20's",
+  "folder": "Under 35 Min",
+  "minutes": 32.5,
+  "duration": "32:30",
+  "tss": 35
+ },
+ {
+  "name": "Aerobic Ramps",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 27
+ },
+ {
+  "name": "Base Miles #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 25
+ },
+ {
+  "name": "Capacity into Sweetspot #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 34
+ },
+ {
+  "name": "Explosive Power into Tempo",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 35
+ },
+ {
+  "name": "Max Aerobic",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 37
+ },
+ {
+  "name": "Sprints into Zone 3 #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 29
+ },
+ {
+  "name": "Steady Climbing #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 36
+ },
+ {
+  "name": "Threshold Block #2",
+  "folder": "Under 35 Min",
+  "minutes": 33.0,
+  "duration": "33:00",
+  "tss": 37
+ },
+ {
+  "name": "30/15's into Threshold #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.2,
+  "duration": "33:15",
+  "tss": 33
+ },
+ {
+  "name": "30/15's into Threshold #2",
+  "folder": "Under 35 Min",
+  "minutes": 33.2,
+  "duration": "33:15",
+  "tss": 34
+ },
+ {
+  "name": "Intensive Capacity #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.2,
+  "duration": "33:15",
+  "tss": 32
+ },
+ {
+  "name": "Power into Tempo #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.2,
+  "duration": "33:15",
+  "tss": 40
+ },
+ {
+  "name": "8min Rolling TT",
+  "folder": "Under 35 Min",
+  "minutes": 33.5,
+  "duration": "33:30",
+  "tss": 40
+ },
+ {
+  "name": "Through the Zones #3",
+  "folder": "Under 35 Min",
+  "minutes": 33.7,
+  "duration": "33:40",
+  "tss": 49
+ },
+ {
+  "name": "30/15's #4",
+  "folder": "Under 35 Min",
+  "minutes": 33.8,
+  "duration": "33:45",
+  "tss": 37
+ },
+ {
+  "name": "Sprints into Zone 3 #1",
+  "folder": "Under 35 Min",
+  "minutes": 33.8,
+  "duration": "33:50",
+  "tss": 35
+ },
+ {
+  "name": "3min Max Aerobic Power",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 43
+ },
+ {
+  "name": "5min Max Aerobic",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 46
+ },
+ {
+  "name": "Depleting Session #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 34
+ },
+ {
+  "name": "Intensive Capacity #2",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 33
+ },
+ {
+  "name": "Lactate Threshold #2",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 44
+ },
+ {
+  "name": "Progressive 25min Climb",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 39
+ },
+ {
+  "name": "Progressive Climb #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 37
+ },
+ {
+  "name": "Race Attacks #2",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 37
+ },
+ {
+  "name": "Race Attacks #3",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 43
+ },
+ {
+  "name": "Sub Threshold #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 33
+ },
+ {
+  "name": "Sub Threshold XX",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 46
+ },
+ {
+  "name": "Tempo #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 31
+ },
+ {
+  "name": "Tempo Surges #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 32
+ },
+ {
+  "name": "Threshold Block #3",
+  "folder": "Under 35 Min",
+  "minutes": 34.0,
+  "duration": "34:00",
+  "tss": 39
+ },
+ {
+  "name": "30/15's #5",
+  "folder": "Under 35 Min",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 42
+ },
+ {
+  "name": "Power into Tempo #2",
+  "folder": "Under 35 Min",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 48
+ },
+ {
+  "name": "Race Attacks #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 51
+ },
+ {
+  "name": "Race simulation #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 44
+ },
+ {
+  "name": "Tempo with 30sec spike",
+  "folder": "Under 35 Min",
+  "minutes": 34.5,
+  "duration": "34:30",
+  "tss": 37
+ },
+ {
+  "name": "Explosive Climb #1",
+  "folder": "Under 35 Min",
+  "minutes": 34.7,
+  "duration": "34:40",
+  "tss": 43
+ },
+ {
+  "name": "30/15's into Threshold #3",
+  "folder": "Under 35 Min",
+  "minutes": 34.8,
+  "duration": "34:45",
+  "tss": 37
+ },
+ {
+  "name": "Power into Tempo #3",
+  "folder": "Under 35 Min",
+  "minutes": 34.8,
+  "duration": "34:45",
+  "tss": 41
+ },
+ {
+  "name": "Sprints into Zone 3 #2",
+  "folder": "Under 35 Min",
+  "minutes": 34.8,
+  "duration": "34:50",
+  "tss": 40
+ },
+ {
+  "name": "30/15's #6",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 43
+ },
+ {
+  "name": "Capacity into Sweetspot #2",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 37
+ },
+ {
+  "name": "Suprathreshold #1",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 44
+ },
+ {
+  "name": "Through the Zones #1",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 37
+ },
+ {
+  "name": "VO2max 2min",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 55
+ },
+ {
+  "name": "VO2max 3min and 2min",
+  "folder": "Under 35 Min",
+  "minutes": 35.0,
+  "duration": "35:00",
+  "tss": 44
+ },
+ {
+  "name": "Anaerobic Capacity …",
+  "folder": "Under 35 Min",
+  "minutes": null,
+  "duration": "",
+  "tss": 27
+ },
+ {
+  "name": "Race Ready Pronto",
+  "folder": "Taper",
+  "minutes": 15.0,
+  "duration": "15:00",
+  "tss": 13
+ },
+ {
+  "name": "Race Ready",
+  "folder": "Taper",
+  "minutes": 25.0,
+  "duration": "25:00",
+  "tss": 24
+ },
+ {
+  "name": "Taper #1",
+  "folder": "Taper",
+  "minutes": 45.0,
+  "duration": "45:00",
+  "tss": 41
+ },
+ {
+  "name": "Pre-Race Session #2",
+  "folder": "Taper",
+  "minutes": 46.0,
+  "duration": "46:00",
+  "tss": 32
+ },
+ {
+  "name": "Pre-FTP Session",
+  "folder": "Taper",
+  "minutes": 46.3,
+  "duration": "46:20",
+  "tss": 41
+ },
+ {
+  "name": "Active Recovery",
+  "folder": "Taper",
+  "minutes": 48.0,
+  "duration": "48:00",
+  "tss": 32
+ },
+ {
+  "name": "Taper #2",
+  "folder": "Taper",
+  "minutes": 50.0,
+  "duration": "50:00",
+  "tss": 51
+ },
+ {
+  "name": "Pyramid",
+  "folder": "Taper",
+  "minutes": 52.0,
+  "duration": "52:00",
+  "tss": 36
+ },
+ {
+  "name": "Race Preparation - Time Trial",
+  "folder": "Taper",
+  "minutes": 53.0,
+  "duration": "53:00",
+  "tss": 39
+ },
+ {
+  "name": "Race Preparation - Road Race",
+  "folder": "Taper",
+  "minutes": 57.2,
+  "duration": "57:10",
+  "tss": 41
+ },
+ {
+  "name": "Taper #3",
+  "folder": "Taper",
+  "minutes": 57.7,
+  "duration": "57:40",
+  "tss": 38
+ },
+ {
+  "name": "Up We Go, Down We Chill",
+  "folder": "Taper",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 23
+ },
+ {
+  "name": "100min Spin 90 and 80",
+  "folder": "Taper",
+  "minutes": 100.0,
+  "duration": "01:40:00",
+  "tss": 62
+ },
+ {
+  "name": "Ramp Test - MyWhoosh",
+  "folder": "Testing",
+  "minutes": 37.0,
+  "duration": "37:00",
+  "tss": 81
+ },
+ {
+  "name": "25sec Intensive Anaerobic",
+  "folder": "Testing",
+  "minutes": 55.1,
+  "duration": "55:05",
+  "tss": 44
+ },
+ {
+  "name": "10min Best effort!",
+  "folder": "Testing",
+  "minutes": 56.0,
+  "duration": "56:00",
+  "tss": 45
+ },
+ {
+  "name": "4min Best effort!",
+  "folder": "Testing",
+  "minutes": 56.5,
+  "duration": "56:30",
+  "tss": 46
+ },
+ {
+  "name": "Best 20 Second Sprint!",
+  "folder": "Testing",
+  "minutes": 58.3,
+  "duration": "58:20",
+  "tss": 43
+ },
+ {
+  "name": "6min Best effort!",
+  "folder": "Testing",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 59
+ },
+ {
+  "name": "Peak 1 Minute Power",
+  "folder": "Testing",
+  "minutes": 60.0,
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "name": "Power Passport",
+  "folder": "Testing",
+  "minutes": 60.1,
+  "duration": "01:00:06",
+  "tss": 27
+ },
+ {
+  "name": "Extensive Anaerobic Best 1min",
+  "folder": "Testing",
+  "minutes": 63.0,
+  "duration": "01:03:00",
+  "tss": 69
+ },
+ {
+  "name": "Peak Power!",
+  "folder": "Testing",
+  "minutes": 66.0,
+  "duration": "01:06:00",
+  "tss": 25
+ },
+ {
+  "name": "FTP Test - MyWhoosh",
+  "folder": "Testing",
+  "minutes": 75.0,
+  "duration": "01:15:00",
+  "tss": 34
+ },
+ {
+  "name": "MyWhoosh INSCYD Power Performance E…",
+  "folder": "Testing",
+  "minutes": 92.5,
+  "duration": "01:32:30",
+  "tss": 33
+ },
+ {
+  "name": "MyWhoosh Powertest by Aerotune",
+  "folder": "Testing",
+  "minutes": 100.2,
+  "duration": "01:40:12",
+  "tss": 130
+ },
+ {
+  "name": "Endurance + 10min Best Effort",
+  "folder": "Testing",
+  "minutes": 120.0,
+  "duration": "02:00:00",
+  "tss": 44
+ }
+]

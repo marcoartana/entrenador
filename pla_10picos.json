@@ -1,0 +1,677 @@
+[
+ {
+  "date": "2026-12-18",
+  "name": "Test d'FTP (final del pla Beginner)",
+  "kind": "test",
+  "minutes": 0
+ },
+ {
+  "date": "2026-12-21",
+  "name": "Zone 2 Steady State",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 44
+ },
+ {
+  "date": "2026-12-23",
+  "name": "Sweetspot #1",
+  "kind": "rodet",
+  "minutes": 50,
+  "folder": "Sweet Spot",
+  "duration": "50:00",
+  "tss": 46
+ },
+ {
+  "date": "2026-12-25",
+  "name": "Zone 2 Endurance #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 120
+ },
+ {
+  "date": "2026-12-28",
+  "name": "The Long View",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 43
+ },
+ {
+  "date": "2026-12-30",
+  "name": "Sweetspot #2",
+  "kind": "rodet",
+  "minutes": 55,
+  "folder": "Sweet Spot",
+  "duration": "55:00",
+  "tss": 53
+ },
+ {
+  "date": "2027-01-01",
+  "name": "Endurance #7",
+  "kind": "rodet",
+  "minutes": 58,
+  "folder": "Endurance",
+  "duration": "58:00",
+  "tss": 45
+ },
+ {
+  "date": "2027-01-02",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 135
+ },
+ {
+  "date": "2027-01-04",
+  "name": "Zone 2 Endurance #1",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-01-06",
+  "name": "Aerobic 12's #3",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 54
+ },
+ {
+  "date": "2027-01-08",
+  "name": "Small Hills, Long Roads",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 40
+ },
+ {
+  "date": "2027-01-09",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 150
+ },
+ {
+  "date": "2027-01-11",
+  "name": "Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "date": "2027-01-13",
+  "name": "Base Miles #3",
+  "kind": "rodet",
+  "minutes": 44,
+  "folder": "Endurance",
+  "duration": "43:50",
+  "tss": 34
+ },
+ {
+  "date": "2027-01-15",
+  "name": "Cadence Changers #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 29
+ },
+ {
+  "date": "2027-01-16",
+  "name": "Viatge",
+  "kind": "viatge",
+  "minutes": 0
+ },
+ {
+  "date": "2027-01-17",
+  "name": "Viatge",
+  "kind": "viatge",
+  "minutes": 0
+ },
+ {
+  "date": "2027-01-18",
+  "name": "Zone 2 Endurance 40min",
+  "kind": "rodet",
+  "minutes": 62,
+  "folder": "Endurance",
+  "duration": "01:02:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-01-20",
+  "name": "Aerobic 15's #1",
+  "kind": "rodet",
+  "minutes": 70,
+  "folder": "Endurance",
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "date": "2027-01-22",
+  "name": "Zone 2 Endurance #1",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-01-23",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 150
+ },
+ {
+  "date": "2027-01-25",
+  "name": "Zone 2 Endurance #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-01-27",
+  "name": "Sweetspot 12 minute",
+  "kind": "rodet",
+  "minutes": 63,
+  "folder": "Sweet Spot",
+  "duration": "01:03:00",
+  "tss": 66
+ },
+ {
+  "date": "2027-01-29",
+  "name": "Zone 2 Endurance 40min",
+  "kind": "rodet",
+  "minutes": 62,
+  "folder": "Endurance",
+  "duration": "01:02:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-01-30",
+  "name": "Eixida llarga (2 h 45 - 3 h): control 3 h còmodes",
+  "kind": "llarga",
+  "minutes": 165
+ },
+ {
+  "date": "2027-02-01",
+  "name": "Zone 2 Steady State",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-02-03",
+  "name": "Sweetspot 15 minute",
+  "kind": "rodet",
+  "minutes": 63,
+  "folder": "Sweet Spot",
+  "duration": "01:03:00",
+  "tss": 65
+ },
+ {
+  "date": "2027-02-05",
+  "name": "Low Cadence Power #1",
+  "kind": "rodet",
+  "minutes": 56,
+  "folder": "Tempo",
+  "duration": "56:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-02-06",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 210
+ },
+ {
+  "date": "2027-02-08",
+  "name": "Base Miles #2",
+  "kind": "rodet",
+  "minutes": 45,
+  "folder": "Endurance",
+  "duration": "44:35",
+  "tss": 33
+ },
+ {
+  "date": "2027-02-10",
+  "name": "Base Miles #3",
+  "kind": "rodet",
+  "minutes": 44,
+  "folder": "Endurance",
+  "duration": "43:50",
+  "tss": 34
+ },
+ {
+  "date": "2027-02-12",
+  "name": "Test d'FTP (rampa)",
+  "kind": "test",
+  "minutes": 0
+ },
+ {
+  "date": "2027-02-13",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 120
+ },
+ {
+  "date": "2027-02-15",
+  "name": "The Long View",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 43
+ },
+ {
+  "date": "2027-02-17",
+  "name": "Sweetspot 20 minute",
+  "kind": "rodet",
+  "minutes": 59,
+  "folder": "Sweet Spot",
+  "duration": "59:00",
+  "tss": 64
+ },
+ {
+  "date": "2027-02-19",
+  "name": "Low Cadence Power #2",
+  "kind": "rodet",
+  "minutes": 56,
+  "folder": "Tempo",
+  "duration": "56:00",
+  "tss": 50
+ },
+ {
+  "date": "2027-02-20",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 225
+ },
+ {
+  "date": "2027-02-22",
+  "name": "Zone 2 Endurance #1",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-02-24",
+  "name": "Sweetspot #5",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Sweet Spot",
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "date": "2027-02-26",
+  "name": "Low Cadence Power #3",
+  "kind": "rodet",
+  "minutes": 62,
+  "folder": "Tempo",
+  "duration": "01:02:00",
+  "tss": 56
+ },
+ {
+  "date": "2027-02-27",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 240
+ },
+ {
+  "date": "2027-03-01",
+  "name": "Zone 2 Endurance 40min",
+  "kind": "rodet",
+  "minutes": 62,
+  "folder": "Endurance",
+  "duration": "01:02:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-03-03",
+  "name": "Tempo #10",
+  "kind": "rodet",
+  "minutes": 70,
+  "folder": "Tempo",
+  "duration": "01:10:00",
+  "tss": 63
+ },
+ {
+  "date": "2027-03-05",
+  "name": "Low Cadence Steps #1",
+  "kind": "rodet",
+  "minutes": 61,
+  "folder": "Sweet Spot",
+  "duration": "01:01:00",
+  "tss": 61
+ },
+ {
+  "date": "2027-03-06",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 240
+ },
+ {
+  "date": "2027-03-08",
+  "name": "Base Miles #3",
+  "kind": "rodet",
+  "minutes": 44,
+  "folder": "Endurance",
+  "duration": "43:50",
+  "tss": 34
+ },
+ {
+  "date": "2027-03-10",
+  "name": "Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "date": "2027-03-12",
+  "name": "Cadence Changers #2",
+  "kind": "rodet",
+  "minutes": 48,
+  "folder": "Endurance",
+  "duration": "48:00",
+  "tss": 34
+ },
+ {
+  "date": "2027-03-13",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 150
+ },
+ {
+  "date": "2027-03-15",
+  "name": "Zone 2 Steady State",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-03-17",
+  "name": "Long Tempo Climb #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Tempo",
+  "duration": "01:00:00",
+  "tss": 64
+ },
+ {
+  "date": "2027-03-19",
+  "name": "SFR Split Cadence #1",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Sweet Spot",
+  "duration": "01:00:00",
+  "tss": 60
+ },
+ {
+  "date": "2027-03-20",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 255
+ },
+ {
+  "date": "2027-03-22",
+  "name": "Zone 2 Endurance #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-03-24",
+  "name": "Tempo #11",
+  "kind": "rodet",
+  "minutes": 76,
+  "folder": "Tempo",
+  "duration": "01:16:00",
+  "tss": 68
+ },
+ {
+  "date": "2027-03-26",
+  "name": "Low Cadence Steps #2",
+  "kind": "rodet",
+  "minutes": 65,
+  "folder": "Sweet Spot",
+  "duration": "01:05:00",
+  "tss": 66
+ },
+ {
+  "date": "2027-03-27",
+  "name": "Eixida llarga (~1000 m)",
+  "kind": "llarga",
+  "minutes": 270
+ },
+ {
+  "date": "2027-03-29",
+  "name": "The Long View",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 43
+ },
+ {
+  "date": "2027-03-31",
+  "name": "Carretera 1 h 30: Alcúdia de Veo, 40 min a tempo (alt.: Tri Tempo #1)",
+  "kind": "carretera",
+  "minutes": 90
+ },
+ {
+  "date": "2027-04-02",
+  "name": "SFR Split Cadence #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Sweet Spot",
+  "duration": "01:00:00",
+  "tss": 63
+ },
+ {
+  "date": "2027-04-03",
+  "name": "Eixida llarga (~1000 m)",
+  "kind": "llarga",
+  "minutes": 270
+ },
+ {
+  "date": "2027-04-05",
+  "name": "Zone 2 Endurance #1",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-04-07",
+  "name": "Carretera 1 h 45 - 2 h: 2x20 min a tempo en pujada (alt.: Rolling Tempo #3)",
+  "kind": "carretera",
+  "minutes": 105
+ },
+ {
+  "date": "2027-04-09",
+  "name": "Zone 2 Endurance #2 (suau)",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-04-10",
+  "name": "SORTIDA GRAN 100-120 km, ~2000 m",
+  "kind": "llarga",
+  "minutes": 300
+ },
+ {
+  "date": "2027-04-12",
+  "name": "Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "date": "2027-04-14",
+  "name": "Test d'FTP (rodet)",
+  "kind": "test",
+  "minutes": 0
+ },
+ {
+  "date": "2027-04-17",
+  "name": "Boda",
+  "kind": "viatge",
+  "minutes": 0
+ },
+ {
+  "date": "2027-04-18",
+  "name": "Opcional: 1 h 30 - 2 h suaus",
+  "kind": "llarga",
+  "minutes": 90
+ },
+ {
+  "date": "2027-04-19",
+  "name": "Zone 2 Endurance 40min",
+  "kind": "rodet",
+  "minutes": 62,
+  "folder": "Endurance",
+  "duration": "01:02:00",
+  "tss": 44
+ },
+ {
+  "date": "2027-04-21",
+  "name": "Carretera 2 h: 2x20 min a tempo / sweet spot (alt.: Sweetspot 20 minute)",
+  "kind": "carretera",
+  "minutes": 120
+ },
+ {
+  "date": "2027-04-23",
+  "name": "High Torque Hills #1",
+  "kind": "rodet",
+  "minutes": 55,
+  "folder": "Tempo",
+  "duration": "55:00",
+  "tss": 53
+ },
+ {
+  "date": "2027-04-24",
+  "name": "SORTIDA GRAN 5 h 30 - 6 h, sectors B+C",
+  "kind": "llarga",
+  "minutes": 330
+ },
+ {
+  "date": "2027-04-26",
+  "name": "Base Miles #2",
+  "kind": "rodet",
+  "minutes": 45,
+  "folder": "Endurance",
+  "duration": "44:35",
+  "tss": 33
+ },
+ {
+  "date": "2027-04-28",
+  "name": "Carretera 1 h 15: 3x10 min a tempo",
+  "kind": "carretera",
+  "minutes": 75
+ },
+ {
+  "date": "2027-04-30",
+  "name": "Zone 2 Endurance #2",
+  "kind": "rodet",
+  "minutes": 60,
+  "folder": "Endurance",
+  "duration": "01:00:00",
+  "tss": 46
+ },
+ {
+  "date": "2027-05-01",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 210
+ },
+ {
+  "date": "2027-05-03",
+  "name": "Base Miles #3",
+  "kind": "rodet",
+  "minutes": 44,
+  "folder": "Endurance",
+  "duration": "43:50",
+  "tss": 34
+ },
+ {
+  "date": "2027-05-05",
+  "name": "Carretera 1 h: 2x10 min a tempo",
+  "kind": "carretera",
+  "minutes": 60
+ },
+ {
+  "date": "2027-05-07",
+  "name": "Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "date": "2027-05-08",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 120
+ },
+ {
+  "date": "2027-05-10",
+  "name": "Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
+ },
+ {
+  "date": "2027-05-12",
+  "name": "Carretera 40 min suaus + 3x2 min",
+  "kind": "carretera",
+  "minutes": 40
+ },
+ {
+  "date": "2027-05-14",
+  "name": "30 min suaus lliures",
+  "kind": "carretera",
+  "minutes": 30
+ },
+ {
+  "date": "2027-05-15",
+  "name": "LA MARXA 134,7 km, +3300 m",
+  "kind": "marxa",
+  "minutes": 0
+ }
+]
