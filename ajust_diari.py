@@ -31,8 +31,8 @@ PREFIX = "10picos-"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---- llindars (ajusta'ls al teu gust) ----
-TSB_ALT = -20        # TSB per sota: fatiga alta (compta 2 punts)
-TSB_MOLT_ALT = -30   # TSB per sota: fatiga molt alta (compta 3 punts)
+TSB_ALT = -25        # TSB per sota: límit de la zona òptima (compta 2 punts)
+TSB_MOLT_ALT = -30   # TSB per sota: "Alt risc" d'Intervals.icu (compta 3 punts)
 RAMP_MAX = 7.0       # pujada de CTL per setmana per damunt: massa ràpid
 HRV_RATIO = 0.85     # HRV per sota d'aquest % de la teua mitjana de 28 dies
 RHR_EXTRA = 5        # bpm per damunt de la teua mitjana

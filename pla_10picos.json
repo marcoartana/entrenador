@@ -526,9 +526,9 @@
  },
  {
   "date": "2027-04-10",
-  "name": "SORTIDA GRAN 100-120 km, ~2000 m",
+  "name": "SORTIDA GRAN 5 h 30, 110-130 km, ~2000 m",
   "kind": "llarga",
-  "minutes": 300
+  "minutes": 330
  },
  {
   "date": "2027-04-12",
@@ -583,9 +583,9 @@
  },
  {
   "date": "2027-04-24",
-  "name": "SORTIDA GRAN 5 h 30 - 6 h, sectors B+C",
+  "name": "SORTIDA GRAN 6 h - 6 h 30, sectors B+C",
   "kind": "llarga",
-  "minutes": 330
+  "minutes": 360
  },
  {
   "date": "2027-04-26",
@@ -670,7 +670,7 @@
  },
  {
   "date": "2027-05-15",
-  "name": "LA MARXA 134,7 km, +3300 m",
+  "name": "LA MARXA 155,5 km, +3409 m",
   "kind": "marxa",
   "minutes": 0
  }
