@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entrenador virtual · La 10 Picos</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--tx:#1c1e21;--mu:#6b7076;--ln:#e3e4e0;--c1:#1f78c1;--c2:#23904f;--c3:#d9650c;--c4:#8a4fbf;--c5:#8d949b;--c6:#d0432c;--zt:#e0a100;--zf:#2aa4dd;--zg:#8f949a;--zo:#27b24a;--zr:#e0392b;--fi:#29a8e0;--fa:#6b3fc7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--card:#1e2125;--tx:#e8e9ea;--mu:#9aa0a6;--ln:#31353a;--c1:#4aa3ea;--c2:#4cc07a;--c3:#f08a3c;--c4:#b58af0;--c5:#9aa3ab;--c6:#f0705a;--zt:#f0b429;--zf:#4cb8ee;--zg:#a5abb2;--zo:#3fd068;--zr:#f2594a;--fi:#4cb8ee;--fa:#a07af0}}
+:root[data-theme="dark"]{--bg:#15171a;--card:#1e2125;--tx:#e8e9ea;--mu:#9aa0a6;--ln:#31353a;--c1:#4aa3ea;--c2:#4cc07a;--c3:#f08a3c;--c4:#b58af0;--c5:#9aa3ab;--c6:#f0705a;--zt:#f0b429;--zf:#4cb8ee;--zg:#a5abb2;--zo:#3fd068;--zr:#f2594a;--fi:#4cb8ee;--fa:#a07af0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:4px 0}h2{font-size:15px;margin:0 0 8px}.mu{color:var(--mu);font-size:13px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px;margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.st{border:1px solid var(--ln);border-radius:10px;padding:8px}.st b{display:block;font-size:20px}
+.ch{overflow-x:auto}svg{display:block;width:100%;height:auto;min-width:520px}
+.leg span{display:inline-block;margin-right:12px;font-size:12px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+.mon{margin:14px 0 4px;font-weight:600}.g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;min-width:640px}
+.w{overflow-x:auto}.h{font-size:11px;color:var(--mu);text-align:center}
+.d{min-height:64px;border:1px solid var(--ln);border-radius:6px;padding:3px;font-size:11px;background:var(--card)}
+.d.o{border:none;background:none}.d.t{outline:2px solid var(--c1)}.d.p{opacity:.55}.n{color:var(--mu)}
+.c{display:block;margin-top:2px;padding:1px 4px;border-radius:4px;color:#fff;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-rodet{background:var(--c1)}.k-llarga{background:var(--c2)}.k-carretera{background:var(--c3)}.k-test{background:var(--c4)}.k-viatge{background:var(--c5)}.k-marxa{background:var(--c6)}
+.ok{color:var(--c2);font-weight:600}.aj{color:var(--c3);font-weight:600}
+button,input{font:inherit}.btn{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:6px 10px;border-radius:8px;cursor:pointer}
+</style></head><body><main>
+<h1>Camí a La 10 Picos</h1>
+<div class="mu" id="sub"></div>
+<div class="card" id="form"></div>
+<div class="card"><h2>Progressió setmanal</h2><div class="ch" id="wk"></div></div>
+<div class="card"><h2>Calendari</h2><div class="leg" id="lg"></div><div id="cal"></div></div>
+<div class="card mu">Dades: <input type="file" id="f" accept=".json"> <span id="gen"></span><br>S’actualitza sola cada matí quan la pàgina està a GitHub Pages. Si no es veuen dades, carrega <b>dades.json</b> a mà.</div>
+</main>
+<script>
+var PLAN=[["2026-12-18","test","Test d’FTP (final del pla Beginner)",0,0,""],["2026-12-21","rodet","Zone 2 Steady State",60,44,"Endurance"],["2026-12-23","rodet","Sweetspot #1",50,46,"Sweet Spot"],["2026-12-25","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2026-12-26","llarga","Eixida llarga",120,0,""],["2026-12-28","rodet","The Long View",60,43,"Endurance"],["2026-12-30","rodet","Sweetspot #2",55,53,"Sweet Spot"],["2027-01-01","rodet","Endurance #7",58,45,"Endurance"],["2027-01-02","llarga","Eixida llarga",135,0,""],["2027-01-04","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-01-06","rodet","Aerobic 12’s #3",60,54,"Endurance"],["2027-01-08","rodet","Small Hills, Long Roads",60,40,"Endurance"],["2027-01-09","llarga","Eixida llarga",150,0,""],["2027-01-11","rodet","Base Miles #1",42,31,"Endurance"],["2027-01-13","rodet","Base Miles #3",44,34,"Endurance"],["2027-01-15","rodet","Cadence Changers #1",42,29,"Endurance"],["2027-01-16","viatge","No disponible",0,0,""],["2027-01-17","viatge","No disponible",0,0,""],["2027-01-18","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-01-20","rodet","Aerobic 15’s #1",70,63,"Endurance"],["2027-01-22","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-01-23","llarga","Eixida llarga",150,0,""],["2027-01-25","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-01-27","rodet","Sweetspot 12 minute",63,66,"Sweet Spot"],["2027-01-29","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-01-30","llarga","Eixida llarga (2 h 45 - 3 h): control 3 h còmodes",165,0,""],["2027-02-01","rodet","Zone 2 Steady State",60,44,"Endurance"],["2027-02-03","rodet","Sweetspot 15 minute",63,65,"Sweet Spot"],["2027-02-05","rodet","Low Cadence Power #1",56,46,"Tempo"],["2027-02-06","llarga","Eixida llarga",210,0,""],["2027-02-08","rodet","Base Miles #2",45,33,"Endurance"],["2027-02-10","rodet","Base Miles #3",44,34,"Endurance"],["2027-02-12","test","Test d’FTP (rampa)",0,0,""],["2027-02-13","llarga","Eixida llarga",120,0,""],["2027-02-15","rodet","The Long View",60,43,"Endurance"],["2027-02-17","rodet","Sweetspot 20 minute",59,64,"Sweet Spot"],["2027-02-19","rodet","Low Cadence Power #2",56,50,"Tempo"],["2027-02-20","llarga","Eixida llarga",225,0,""],["2027-02-22","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-02-24","rodet","Sweetspot #5",60,63,"Sweet Spot"],["2027-02-26","rodet","Low Cadence Power #3",62,56,"Tempo"],["2027-02-27","llarga","Eixida llarga",240,0,""],["2027-03-01","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-03-03","rodet","Tempo #10",70,63,"Tempo"],["2027-03-05","rodet","Low Cadence Steps #1",61,61,"Sweet Spot"],["2027-03-06","llarga","Eixida llarga",240,0,""],["2027-03-08","rodet","Base Miles #3",44,34,"Endurance"],["2027-03-10","rodet","Base Miles #1",42,31,"Endurance"],["2027-03-12","rodet","Cadence Changers #2",48,34,"Endurance"],["2027-03-13","llarga","Eixida llarga",150,0,""],["2027-03-15","rodet","Zone 2 Steady State",60,44,"Endurance"],["2027-03-17","rodet","Long Tempo Climb #2",60,64,"Tempo"],["2027-03-19","rodet","SFR Split Cadence #1",60,60,"Sweet Spot"],["2027-03-20","llarga","Eixida llarga",255,0,""],["2027-03-22","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-03-24","rodet","Tempo #11",76,68,"Tempo"],["2027-03-26","rodet","Low Cadence Steps #2",65,66,"Sweet Spot"],["2027-03-27","llarga","Eixida llarga (~1000 m)",270,0,""],["2027-03-29","rodet","The Long View",60,43,"Endurance"],["2027-03-31","carretera","Carretera 1 h 30: Alcúdia de Veo, 40 min a tempo (alt.: Tri Tempo #1)",90,0,""],["2027-04-02","rodet","SFR Split Cadence #2",60,63,"Sweet Spot"],["2027-04-03","llarga","Eixida llarga (~1000 m)",270,0,""],["2027-04-05","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-04-07","carretera","Carretera 1 h 45 - 2 h: 2x20 min a tempo en pujada (alt.: Rolling Tempo #3)",105,0,""],["2027-04-09","rodet","Zone 2 Endurance #2 (suau)",60,46,"Endurance"],["2027-04-10","llarga","SORTIDA GRAN 5 h 30, 110-130 km, ~2000 m",330,0,""],["2027-04-12","rodet","Base Miles #1",42,31,"Endurance"],["2027-04-14","test","Test d’FTP (rodet)",0,0,""],["2027-04-17","viatge","No disponible",0,0,""],["2027-04-18","llarga","Opcional: 1 h 30 - 2 h suaus",90,0,""],["2027-04-19","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-04-21","carretera","Carretera 2 h: 2x20 min a tempo / sweet spot (alt.: Sweetspot 20 minute)",120,0,""],["2027-04-23","rodet","High Torque Hills #1",55,53,"Tempo"],["2027-04-24","llarga","SORTIDA GRAN 6 h - 6 h 30, sectors B+C",360,0,""],["2027-04-26","rodet","Base Miles #2",45,33,"Endurance"],["2027-04-28","carretera","Carretera 1 h 15: 3x10 min a tempo",75,0,""],["2027-04-30","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-05-01","llarga","Eixida llarga",210,0,""],["2027-05-03","rodet","Base Miles #3",44,34,"Endurance"],["2027-05-05","carretera","Carretera 1 h: 2x10 min a tempo",60,0,""],["2027-05-07","rodet","Base Miles #1",42,31,"Endurance"],["2027-05-08","llarga","Eixida llarga",120,0,""],["2027-05-10","rodet","Base Miles #1",42,31,"Endurance"],["2027-05-12","carretera","Carretera 40 min suaus + 3x2 min",40,0,""],["2027-05-14","carretera","30 min suaus lliures",30,0,""],["2027-05-15","marxa","LA MARXA 155,5 km, +3409 m",0,0,""]];
+var KL={rodet:"Rodet",llarga:"Eixida llarga",carretera:"Carretera",test:"Test FTP",viatge:"No disponible",marxa:"La marxa"};
+var SNAP=null;try{SNAP=JSON.parse(localStorage.getItem("snap"))}catch(e){}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function iso(d){return d.toISOString().slice(0,10)}
+function wkey(s){var d=new Date(s+"T12:00:00Z"),k=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-k);return iso(d)}
+var TODAY=iso(new Date());
+function maps(){var ev={},ld={};if(SNAP){(SNAP.ev||[]).forEach(function(e){ev[e.d]=e});(SNAP.acts||[]).forEach(function(a){ld[a.d]=(ld[a.d]||0)+(a.load||0)})}return{ev:ev,ld:ld}}
+function bars(rows,series,h){var w=720,m=28,n=rows.length,bw=(w-m)/n,max=1;rows.forEach(function(r){series.forEach(function(s){max=Math.max(max,r[s.k]||0)})});
+var o='<svg viewBox="0 0 '+w+' '+(h+34)+'">',sw=bw/series.length*.8;
+rows.forEach(function(r,i){series.forEach(function(s,j){var v=r[s.k]||0,bh=v/max*h;o+='<rect x="'+(m+i*bw+j*sw+bw*.1)+'" y="'+(h-bh+6)+'" width="'+sw+'" height="'+bh+'" rx="2" fill="'+s.c+'"/>'});if(i%3==0)o+='<text x="'+(m+i*bw)+'" y="'+(h+22)+'" font-size="10" fill="var(--mu)">'+r.l+'</text>'});
+return o+'<text x="0" y="14" font-size="10" fill="var(--mu)">'+Math.round(max)+'</text></svg>'}
+function drawWeeks(){var M=maps(),W={};PLAN.forEach(function(p){var k=wkey(p[0]);W[k]=W[k]||{tss:0,h:0,real:0};if(p[1]=="rodet")W[k].tss+=p[4]||0;if(p[1]=="llarga")W[k].h+=(p[3]||0)/60});
+Object.keys(M.ld).forEach(function(d){var k=wkey(d);if(W[k])W[k].real+=M.ld[d]});
+var rows=Object.keys(W).sort().map(function(k){return{l:k.slice(8)+"/"+k.slice(5,7),tss:W[k].tss,real:W[k].real,h:W[k].h}});
+var a=bars(rows,[{k:"tss",c:"var(--c1)"},{k:"real",c:"var(--c3)"}],110),b=bars(rows,[{k:"h",c:"var(--c2)"}],90);
+document.getElementById("wk").innerHTML='<div class="leg"><span><i style="background:var(--c1)"></i>TSS previst rodet</span><span><i style="background:var(--c3)"></i>TSS real (totes les activitats)</span></div>'+a+'<div class="leg" style="margin-top:8px"><span><i style="background:var(--c2)"></i>Eixida llarga prevista (h)</span></div>'+b}
+var ZB=[20,5,-10,-30],ZC=["var(--zt)","var(--zf)","var(--zg)","var(--zo)","var(--zr)"],ZN=["Transició","Fresc","Zona grisa","Òptim","Alt risc"];
+function zi(v){return v>20?0:v>5?1:v>-10?2:v>=-30?3:4}
+function drawForm(){var el=document.getElementById("form");if(!SNAP||!SNAP.wellness||!SNAP.wellness.length){el.innerHTML='<h2>Estat de forma</h2><div class="mu">Encara no hi ha dades: carrega dades.json (peu de la pàgina).</div>';return}
+var w=SNAP.wellness.filter(function(x){return x.ctl!=null&&x.atl!=null}).slice(-90),L=w[w.length-1];if(!L){el.innerHTML='<h2>Estat de forma</h2><div class="mu">Sense CTL/ATL.</div>';return}
+var X=720,H=150,mx=1;w.forEach(function(r){mx=Math.max(mx,r.ctl,r.atl)});
+var raw=mx*1.05/6,mg=Math.pow(10,Math.floor(Math.log10(raw))),st=[1,2,5,10].map(function(m){return m*mg}).filter(function(s){return s>=raw})[0],hiC=Math.ceil(mx*1.05/st)*st;
+var f=function(v){return 6+(hiC-v)/hiC*H},xs=function(i){return 28+i*(X-28)/Math.max(1,w.length-1)};
+var pl=function(k,c){return'<polyline fill="none" stroke="'+c+'" stroke-width="2" points="'+w.map(function(r,i){return xs(i)+","+f(r[k])}).join(" ")+'"/>'};
+var grid="";for(var gv=0;gv<=hiC+1e-9;gv+=st)grid+='<line x1="28" x2="'+X+'" y1="'+f(gv)+'" y2="'+f(gv)+'" stroke="var(--ln)" stroke-width="1"/><text x="0" y="'+(f(gv)+4)+'" font-size="10" fill="var(--mu)">'+(Math.round(gv*10)/10)+'</text>';
+var area='<polygon fill="var(--fi)" opacity=".12" points="'+xs(0)+','+f(0)+' '+w.map(function(r,i){return xs(i)+","+f(r.ctl)}).join(" ")+' '+xs(w.length-1)+','+f(0)+'"/>';
+var yC=f(L.ctl),yA=f(L.atl);if(Math.abs(yA-yC)<13){yA=yA<=yC?yC-13:yC+13}
+var tags='<line x1="28" x2="'+X+'" y1="'+f(L.ctl)+'" y2="'+f(L.ctl)+'" stroke="var(--mu)" stroke-dasharray="2 3" opacity=".6"/><text x="'+(X+6)+'" y="'+(yC+4)+'" font-size="11" fill="var(--fi)">Aptitud</text><text x="'+(X+6)+'" y="'+(yA+4)+'" font-size="11" fill="var(--fa)">Fatiga</text>';
+var t=w.map(function(r){return r.ctl-r.atl}),lo=Math.min(-35,Math.min.apply(null,t)),hi=Math.max(25,Math.max.apply(null,t)),HT=170,g=function(v){return 6+(hi-v)/(hi-lo)*HT},tsb=t[t.length-1],z=zi(tsb);
+var bands="",ed=[hi].concat(ZB,[lo]);for(var k=0;k<5;k++)bands+='<rect x="28" width="'+(X-28)+'" y="'+g(ed[k])+'" height="'+(g(ed[k+1])-g(ed[k]))+'" fill="'+ZC[k]+'" opacity=".13"/><text x="'+(X+6)+'" y="'+((g(ed[k])+g(ed[k+1]))/2+4)+'" font-size="11" fill="'+ZC[k]+'">'+ZN[k]+'</text>';
+var ticks=ZB.map(function(b){return'<text x="0" y="'+(g(b)+4)+'" font-size="10" fill="var(--mu)">'+b+'</text>'}).join("");
+var seg="";for(var i=0;i<t.length-1;i++){var v0=t[i],v1=t[i+1],c=[0,1];ZB.forEach(function(b){if((v0-b)*(v1-b)<0)c.push((b-v0)/(v1-v0))});c.sort(function(a,b){return a-b});
+for(var j=0;j<c.length-1;j++){var ta=c[j],tb=c[j+1];if(tb-ta<1e-9)continue;var va=v0+(v1-v0)*ta,vb=v0+(v1-v0)*tb,col=ZC[zi(v0+(v1-v0)*(ta+tb)/2)];
+seg+='<line x1="'+(xs(i)+(xs(i+1)-xs(i))*ta)+'" y1="'+g(va)+'" x2="'+(xs(i)+(xs(i+1)-xs(i))*tb)+'" y2="'+g(vb)+'" stroke="'+col+'" stroke-width="2.5" stroke-linecap="round"/>'}}
+var S=function(l,v){return v==null?"":'<div class="st"><span class="mu">'+l+'</span><b>'+v+'</b></div>'};
+el.innerHTML='<h2>Estat de forma</h2><div class="stats">'+S("Aptitud (CTL)",Math.round(L.ctl))+S("Fatiga (ATL)",Math.round(L.atl))+'<div class="st"><span class="mu">Forma (TSB)</span><b style="color:'+ZC[z]+'">'+Math.round(tsb)+'</b><span class="mu">'+ZN[z]+'</span></div>'+S("HRV",L.hrv!=null?Math.round(L.hrv):null)+S("Pols repòs",L.restingHR!=null?Math.round(L.restingHR):null)+S("Son (h)",L.sleepSecs?(L.sleepSecs/3600).toFixed(1):null)+S("Estrès",L.stress!=null?Math.round(L.stress):null)+'</div>'
++'<div class="ch"><svg viewBox="0 0 '+(X+90)+' '+(H+14)+'">'+grid+area+pl("ctl","var(--fi)")+pl("atl","var(--fa)")+tags+'</svg></div><div class="leg"><span><i style="background:var(--fi)"></i>Aptitud (CTL)</span><span><i style="background:var(--fa)"></i>Fatiga (ATL)</span></div>'
++'<h2 style="margin-top:12px">Forma (TSB)</h2><div class="ch"><svg viewBox="0 0 '+(X+90)+' '+(HT+14)+'">'+bands+ticks+seg+'</svg></div><div class="leg"><span><i style="background:var(--zt)"></i>Transició &gt; 20</span><span><i style="background:var(--zf)"></i>Fresc 5 a 20</span><span><i style="background:var(--zg)"></i>Zona grisa −10 a 5</span><span><i style="background:var(--zo)"></i>Òptim −30 a −10</span><span><i style="background:var(--zr)"></i>Alt risc &lt; −30</span></div>'}
+function drawCal(){var M=maps(),P={};PLAN.forEach(function(p){(P[p[0]]=P[p[0]]||[]).push(p)});var o="";
+for(var y=2026,mo=11;!(y==2027&&mo==5+1);){var first=new Date(Date.UTC(y,mo,1)),pad=(first.getUTCDay()+6)%7,dim=new Date(Date.UTC(y,mo+1,0)).getUTCDate();
+o+='<div class="mon">'+["gener","febrer","març","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"][mo]+" "+y+'</div><div class="w"><div class="g">'+["Dl","Dm","Dc","Dj","Dv","Ds","Dg"].map(function(x){return'<div class="h">'+x+'</div>'}).join("");
+for(var i=0;i<pad;i++)o+='<div class="d o"></div>';
+for(var d=1;d<=dim;d++){var s=y+"-"+String(mo+1).padStart(2,"0")+"-"+String(d).padStart(2,"0"),cl="d"+(s==TODAY?" t":"")+(s<TODAY?" p":""),inner='<span class="n">'+d+'</span>';
+(P[s]||[]).forEach(function(p){var nm=p[2],aj="";var e=M.ev[s];if(e&&p[1]=="rodet"){nm=String(e.name||"").replace(/^\[[^\]]*\]\s*/,"")||nm;if(/^AJUSTADA/.test(e.desc||""))aj=" ⟳"}
+inner+='<span class="c k-'+p[1]+'" title="'+esc(nm+(p[4]?" · TSS "+p[4]:""))+'">'+esc(nm)+aj+'</span>'});
+if(M.ld[s])inner+='<span class="ok">✓ '+Math.round(M.ld[s])+'</span>';
+o+='<div class="'+cl+'">'+inner+'</div>'}
+o+='</div></div>';mo++;if(mo>11){mo=0;y++}}
+document.getElementById("cal").innerHTML=o}
+function render(){var days=Math.ceil((new Date("2027-05-15T12:00:00Z")-new Date(TODAY+"T12:00:00Z"))/864e5);
+document.getElementById("sub").textContent="Dissabte 15 de maig de 2027 · Onda · 155,5 km i +3409 m · FTP 222 W · "+(days>0?"queden "+days+" dies":"")
+;document.getElementById("gen").textContent=SNAP&&SNAP.generat?"(dades del "+SNAP.generat.slice(0,10)+")":"";
+document.getElementById("lg").innerHTML=Object.keys(KL).map(function(k){return'<span><i class="k-'+k+'"></i>'+KL[k]+'</span>'}).join("")+'<span>⟳ ajustada · ✓ TSS fet</span>';
+drawForm();drawWeeks();drawCal()}
+document.getElementById("f").onchange=function(ev){var f=ev.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{SNAP=JSON.parse(r.result);try{localStorage.setItem("snap",r.result)}catch(e){}}catch(e){alert("Fitxer no vàlid")}render()};r.readAsText(f)};
+render();
+try{fetch("dades.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){if(j&&j.wellness){SNAP=j;try{localStorage.setItem("snap",JSON.stringify(j))}catch(e){}render()}}).catch(function(){})}catch(e){}
+</script></body></html>
