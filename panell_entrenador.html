@@ -13,24 +13,29 @@ h1{font-size:20px;margin:4px 0}h2{font-size:15px;margin:0 0 8px}.mu{color:var(--
 .card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px;margin:12px 0}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
 .st{border:1px solid var(--ln);border-radius:10px;padding:8px}.st b{display:block;font-size:20px}
-.ch{overflow-x:auto}svg{display:block;width:100%;height:auto;min-width:520px}
+.ch{overflow-x:auto}svg{display:block;width:100%;height:auto}.ch svg{cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .leg span{display:inline-block;margin-right:12px;font-size:12px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
-.mon{margin:14px 0 4px;font-weight:600}.g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;min-width:640px}
-.w{overflow-x:auto}.h{font-size:11px;color:var(--mu);text-align:center}
+.mon{margin:14px 0 4px;font-weight:600}.g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.h{font-size:11px;color:var(--mu);text-align:center}
 .d{min-height:64px;border:1px solid var(--ln);border-radius:6px;padding:3px;font-size:11px;background:var(--card)}
 .d.o{border:none;background:none}.d.t{outline:2px solid var(--c1)}.d.p{opacity:.55}.n{color:var(--mu)}
 .c{display:block;margin-top:2px;padding:1px 4px;border-radius:4px;color:#fff;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .k-rodet{background:var(--c1)}.k-llarga{background:var(--c2)}.k-carretera{background:var(--c3)}.k-test{background:var(--c4)}.k-viatge{background:var(--c5)}.k-marxa{background:var(--c6)}
 .ok{color:var(--c2);font-weight:600}.aj{color:var(--c3);font-weight:600}
+.d[data-d]{cursor:pointer}.cs{display:none}
+#sh{display:none;position:fixed;left:0;right:0;bottom:0;max-height:55vh;overflow:auto;background:var(--card);border-top:1px solid var(--ln);box-shadow:0 -4px 16px rgba(0,0,0,.18);padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));z-index:20}
+@media (max-width:640px){main{padding:10px}.card{padding:10px}.d{min-height:50px;padding:2px;font-size:10px}.cf{display:none}.cs{display:inline}.c{text-align:center;font-size:10px;padding:1px 0}.n{font-size:10px}.leg span{margin-right:8px}}
 button,input{font:inherit}.btn{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:6px 10px;border-radius:8px;cursor:pointer}
 </style></head><body><main>
 <h1>Camí a La 10 Picos</h1>
 <div class="mu" id="sub"></div>
+<div class="card" id="sum"></div>
 <div class="card" id="form"></div>
 <div class="card"><h2>Progressió setmanal</h2><div class="ch" id="wk"></div></div>
 <div class="card"><h2>Calendari</h2><div class="leg" id="lg"></div><div id="cal"></div></div>
 <div class="card mu">Dades: <input type="file" id="f" accept=".json"> <span id="gen"></span><br>S’actualitza sola cada matí quan la pàgina està a GitHub Pages. Si no es veuen dades, carrega <b>dades.json</b> a mà.</div>
 </main>
+<div id="sh"></div>
 <script>
 var PLAN=[["2026-12-18","test","Test d’FTP (final del pla Beginner)",0,0,""],["2026-12-21","rodet","Zone 2 Steady State",60,44,"Endurance"],["2026-12-23","rodet","Sweetspot #1",50,46,"Sweet Spot"],["2026-12-25","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2026-12-26","llarga","Eixida llarga",120,0,""],["2026-12-28","rodet","The Long View",60,43,"Endurance"],["2026-12-30","rodet","Sweetspot #2",55,53,"Sweet Spot"],["2027-01-01","rodet","Endurance #7",58,45,"Endurance"],["2027-01-02","llarga","Eixida llarga",135,0,""],["2027-01-04","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-01-06","rodet","Aerobic 12’s #3",60,54,"Endurance"],["2027-01-08","rodet","Small Hills, Long Roads",60,40,"Endurance"],["2027-01-09","llarga","Eixida llarga",150,0,""],["2027-01-11","rodet","Base Miles #1",42,31,"Endurance"],["2027-01-13","rodet","Base Miles #3",44,34,"Endurance"],["2027-01-15","rodet","Cadence Changers #1",42,29,"Endurance"],["2027-01-16","viatge","No disponible",0,0,""],["2027-01-17","viatge","No disponible",0,0,""],["2027-01-18","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-01-20","rodet","Aerobic 15’s #1",70,63,"Endurance"],["2027-01-22","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-01-23","llarga","Eixida llarga",150,0,""],["2027-01-25","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-01-27","rodet","Sweetspot 12 minute",63,66,"Sweet Spot"],["2027-01-29","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-01-30","llarga","Eixida llarga (2 h 45 - 3 h): control 3 h còmodes",165,0,""],["2027-02-01","rodet","Zone 2 Steady State",60,44,"Endurance"],["2027-02-03","rodet","Sweetspot 15 minute",63,65,"Sweet Spot"],["2027-02-05","rodet","Low Cadence Power #1",56,46,"Tempo"],["2027-02-06","llarga","Eixida llarga",210,0,""],["2027-02-08","rodet","Base Miles #2",45,33,"Endurance"],["2027-02-10","rodet","Base Miles #3",44,34,"Endurance"],["2027-02-12","test","Test d’FTP (rampa)",0,0,""],["2027-02-13","llarga","Eixida llarga",120,0,""],["2027-02-15","rodet","The Long View",60,43,"Endurance"],["2027-02-17","rodet","Sweetspot 20 minute",59,64,"Sweet Spot"],["2027-02-19","rodet","Low Cadence Power #2",56,50,"Tempo"],["2027-02-20","llarga","Eixida llarga",225,0,""],["2027-02-22","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-02-24","rodet","Sweetspot #5",60,63,"Sweet Spot"],["2027-02-26","rodet","Low Cadence Power #3",62,56,"Tempo"],["2027-02-27","llarga","Eixida llarga",240,0,""],["2027-03-01","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-03-03","rodet","Tempo #10",70,63,"Tempo"],["2027-03-05","rodet","Low Cadence Steps #1",61,61,"Sweet Spot"],["2027-03-06","llarga","Eixida llarga",240,0,""],["2027-03-08","rodet","Base Miles #3",44,34,"Endurance"],["2027-03-10","rodet","Base Miles #1",42,31,"Endurance"],["2027-03-12","rodet","Cadence Changers #2",48,34,"Endurance"],["2027-03-13","llarga","Eixida llarga",150,0,""],["2027-03-15","rodet","Zone 2 Steady State",60,44,"Endurance"],["2027-03-17","rodet","Long Tempo Climb #2",60,64,"Tempo"],["2027-03-19","rodet","SFR Split Cadence #1",60,60,"Sweet Spot"],["2027-03-20","llarga","Eixida llarga",255,0,""],["2027-03-22","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-03-24","rodet","Tempo #11",76,68,"Tempo"],["2027-03-26","rodet","Low Cadence Steps #2",65,66,"Sweet Spot"],["2027-03-27","llarga","Eixida llarga (~1000 m)",270,0,""],["2027-03-29","rodet","The Long View",60,43,"Endurance"],["2027-03-31","carretera","Carretera 1 h 30: Alcúdia de Veo, 40 min a tempo (alt.: Tri Tempo #1)",90,0,""],["2027-04-02","rodet","SFR Split Cadence #2",60,63,"Sweet Spot"],["2027-04-03","llarga","Eixida llarga (~1000 m)",270,0,""],["2027-04-05","rodet","Zone 2 Endurance #1",60,46,"Endurance"],["2027-04-07","carretera","Carretera 1 h 45 - 2 h: 2x20 min a tempo en pujada (alt.: Rolling Tempo #3)",105,0,""],["2027-04-09","rodet","Zone 2 Endurance #2 (suau)",60,46,"Endurance"],["2027-04-10","llarga","SORTIDA GRAN 5 h 30, 110-130 km, ~2000 m",330,0,""],["2027-04-12","rodet","Base Miles #1",42,31,"Endurance"],["2027-04-14","test","Test d’FTP (rodet)",0,0,""],["2027-04-17","viatge","No disponible",0,0,""],["2027-04-18","llarga","Opcional: 1 h 30 - 2 h suaus",90,0,""],["2027-04-19","rodet","Zone 2 Endurance 40min",62,44,"Endurance"],["2027-04-21","carretera","Carretera 2 h: 2x20 min a tempo / sweet spot (alt.: Sweetspot 20 minute)",120,0,""],["2027-04-23","rodet","High Torque Hills #1",55,53,"Tempo"],["2027-04-24","llarga","SORTIDA GRAN 6 h - 6 h 30, sectors B+C",360,0,""],["2027-04-26","rodet","Base Miles #2",45,33,"Endurance"],["2027-04-28","carretera","Carretera 1 h 15: 3x10 min a tempo",75,0,""],["2027-04-30","rodet","Zone 2 Endurance #2",60,46,"Endurance"],["2027-05-01","llarga","Eixida llarga",210,0,""],["2027-05-03","rodet","Base Miles #3",44,34,"Endurance"],["2027-05-05","carretera","Carretera 1 h: 2x10 min a tempo",60,0,""],["2027-05-07","rodet","Base Miles #1",42,31,"Endurance"],["2027-05-08","llarga","Eixida llarga",120,0,""],["2027-05-10","rodet","Base Miles #1",42,31,"Endurance"],["2027-05-12","carretera","Carretera 40 min suaus + 3x2 min",40,0,""],["2027-05-14","carretera","30 min suaus lliures",30,0,""],["2027-05-15","marxa","LA MARXA 155,5 km, +3409 m",0,0,""]];
 var KL={rodet:"Rodet",llarga:"Eixida llarga",carretera:"Carretera",test:"Test FTP",viatge:"No disponible",marxa:"La marxa"};
@@ -40,7 +45,7 @@ function iso(d){return d.toISOString().slice(0,10)}
 function wkey(s){var d=new Date(s+"T12:00:00Z"),k=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-k);return iso(d)}
 var TODAY=iso(new Date());
 function maps(){var ev={},ld={};if(SNAP){(SNAP.ev||[]).forEach(function(e){ev[e.d]=e});(SNAP.acts||[]).forEach(function(a){ld[a.d]=(ld[a.d]||0)+(a.load||0)})}return{ev:ev,ld:ld}}
-function bars(rows,series,h){var w=720,m=28,n=rows.length,bw=(w-m)/n,max=1;rows.forEach(function(r){series.forEach(function(s){max=Math.max(max,r[s.k]||0)})});
+function bars(rows,series,h){var w=Math.max(260,Math.min(900,cwid("wk",0))),m=28,n=rows.length,bw=(w-m)/n,max=1;rows.forEach(function(r){series.forEach(function(s){max=Math.max(max,r[s.k]||0)})});
 var o='<svg viewBox="0 0 '+w+' '+(h+34)+'">',sw=bw/series.length*.8;
 rows.forEach(function(r,i){series.forEach(function(s,j){var v=r[s.k]||0,bh=v/max*h;o+='<rect x="'+(m+i*bw+j*sw+bw*.1)+'" y="'+(h-bh+6)+'" width="'+sw+'" height="'+bh+'" rx="2" fill="'+s.c+'"/>'});if(i%3==0)o+='<text x="'+(m+i*bw)+'" y="'+(h+22)+'" font-size="10" fill="var(--mu)">'+r.l+'</text>'});
 return o+'<text x="0" y="14" font-size="10" fill="var(--mu)">'+Math.round(max)+'</text></svg>'}
@@ -49,11 +54,72 @@ Object.keys(M.ld).forEach(function(d){var k=wkey(d);if(W[k])W[k].real+=M.ld[d]})
 var rows=Object.keys(W).sort().map(function(k){return{l:k.slice(8)+"/"+k.slice(5,7),tss:W[k].tss,real:W[k].real,h:W[k].h}});
 var a=bars(rows,[{k:"tss",c:"var(--c1)"},{k:"real",c:"var(--c3)"}],110),b=bars(rows,[{k:"h",c:"var(--c2)"}],90);
 document.getElementById("wk").innerHTML='<div class="leg"><span><i style="background:var(--c1)"></i>TSS previst rodet</span><span><i style="background:var(--c3)"></i>TSS real (totes les activitats)</span></div>'+a+'<div class="leg" style="margin-top:8px"><span><i style="background:var(--c2)"></i>Eixida llarga prevista (h)</span></div>'+b}
+var FD=null,DN=["dg","dl","dt","dc","dj","dv","ds"],MN=["gen","febr","març","abr","maig","juny","jul","ag","set","oct","nov","des"];
+function T(x,y,t,c,a){return'<text x="'+x+'" y="'+y+'" text-anchor="'+(a||"middle")+'" font-size="12" font-weight="600" fill="'+c+'" stroke="var(--card)" stroke-width="3" paint-order="stroke">'+t+'</text>'}
+function ab(y){return y-8<11?y+16:y-8}
+function two(a,b,m){var r;if(Math.abs(a.y-b.y)<16)r=a.y<=b.y?[ab(a.y),b.y+16]:[a.y+16,ab(b.y)];else r=[ab(a.y),ab(b.y)];return r.map(function(v){return Math.min(v,m)})}
+function dtx(s){var d=new Date(s+"T12:00:00Z");return DN[d.getUTCDay()]+" "+d.getUTCDate()+" "+MN[d.getUTCMonth()]}
+function hvOff(){["1","2"].forEach(function(k){var e=document.getElementById("e"+k),g=document.getElementById("h"+k);if(e)e.setAttribute("display","inline");if(g)g.setAttribute("display","none")})}
+function hv(i){var d=FD;if(!d)return;var x=d.xs(i),r=d.w[i],tv=d.t[i],an=x>d.X-30?"end":x<60?"start":"middle",dx=Math.max(60,Math.min(d.X-40,x)),dd=dtx(r.id),zc=ZC[zi(tv)];
+var p=two({y:d.f(r.ctl)},{y:d.f(r.atl)},d.H+2);
+var g1='<line x1="'+x+'" x2="'+x+'" y1="4" y2="'+(d.H+2)+'" stroke="var(--mu)" stroke-dasharray="3 3"/><circle cx="'+x+'" cy="'+d.f(r.ctl)+'" r="3.5" fill="var(--fi)"/><circle cx="'+x+'" cy="'+d.f(r.atl)+'" r="3.5" fill="var(--fa)"/>'+T(x,p[0],Math.round(r.ctl),"var(--fi)",an)+T(x,p[1],Math.round(r.atl),"var(--fa)",an)+T(dx,d.H+12,dd,"var(--mu)","middle");
+var q=Math.min(ab(d.g(tv)),d.HT+2);
+var g2='<line x1="'+x+'" x2="'+x+'" y1="4" y2="'+(d.HT+2)+'" stroke="var(--mu)" stroke-dasharray="3 3"/><circle cx="'+x+'" cy="'+d.g(tv)+'" r="3.5" fill="'+zc+'"/>'+T(x,q,Math.round(tv),zc,an)+T(dx,d.HT+12,dd,"var(--mu)","middle");
+[["1",g1],["2",g2]].forEach(function(k){var e=document.getElementById("e"+k[0]),g=document.getElementById("h"+k[0]);if(e)e.setAttribute("display","none");if(g){g.innerHTML=k[1];g.setAttribute("display","inline")}})}
+function bindHover(){["s1","s2"].forEach(function(id){var s=document.getElementById(id);if(!s||!s.addEventListener||!FD)return;
+var idx=function(cx){var r=s.getBoundingClientRect(),vx=(cx-r.left)/r.width*(FD.X+RM),i=Math.round((vx-28)/(FD.X-28)*(FD.n-1));return Math.max(0,Math.min(FD.n-1,i))};
+s.addEventListener("pointermove",function(e){if(e.pointerType=="mouse")hv(idx(e.clientX))});
+s.addEventListener("pointerleave",function(e){if(e.pointerType=="mouse")hvOff()});
+var tm=null,act=false,sx=0,sy=0;
+s.addEventListener("touchstart",function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;act=false;clearTimeout(tm);tm=setTimeout(function(){act=true;hv(idx(sx));try{if(navigator.vibrate)navigator.vibrate(15)}catch(x){}},350)},{passive:true});
+s.addEventListener("touchmove",function(e){var t=e.touches[0];if(act){if(e.cancelable)e.preventDefault();hv(idx(t.clientX))}else if(Math.abs(t.clientX-sx)>10||Math.abs(t.clientY-sy)>10)clearTimeout(tm)},{passive:false});
+var en=function(){clearTimeout(tm);if(act){act=false;hvOff()}};
+s.addEventListener("touchend",en);s.addEventListener("touchcancel",en);
+s.addEventListener("contextmenu",function(e){e.preventDefault()})})}
+var RM=64;
+function cwid(id,p){var e=document.getElementById(id);return e&&e.clientWidth>60?e.clientWidth-p:720}
+function dur(m){if(!m)return"";var h=Math.floor(m/60),r=Math.round(m%60);return h?h+" h"+(r?" "+r+" min":""):r+" min"}
+function sdur(m){var h=Math.floor(m/60),r=Math.round(m%60);return h?h+"h"+(r?String(r).padStart(2,"0"):""):r+"m"}
+function shortLbl(p){var k=p[1];return k=="rodet"?(p[4]?String(p[4]):"R"):(k=="llarga"||k=="carretera")?(p[3]?sdur(p[3]):k=="llarga"?"L":"C"):k=="test"?"FTP":k=="viatge"?"—":"★"}
+var DL=["diumenge","dilluns","dimarts","dimecres","dijous","divendres","dissabte"],ML=["de gener","de febrer","de març","d’abril","de maig","de juny","de juliol","d’agost","de setembre","d’octubre","de novembre","de desembre"];
+function fdate(s){var d=new Date(s+"T12:00:00Z");return DL[d.getUTCDay()]+" "+d.getUTCDate()+" "+ML[d.getUTCMonth()]}
+function showDay(s){var M=maps(),P=PLAN.filter(function(p){return p[0]==s}),e=M.ev[s],o='<button class="btn" id="shx" style="float:right">×</button><b>'+fdate(s)+'</b>';
+if(!P.length)o+='<div class="mu" style="margin-top:6px">Sense sessió planificada.</div>';
+P.forEach(function(p){var nm=p[2],ex="";if(e&&p[1]=="rodet"){nm=String(e.name||"").replace(/^\[[^\]]*\]\s*/,"")||nm;if(/^AJUSTADA/.test(e.desc||""))ex='<div class="aj">'+esc(e.desc)+'</div>'}
+var det=[];if(p[5])det.push("Carpeta "+esc(p[5]));if(p[3])det.push(dur(p[3]));if(p[4])det.push("TSS "+p[4]);
+o+='<div style="margin-top:8px"><span class="c k-'+p[1]+'" style="display:inline-block;padding:1px 6px">'+KL[p[1]]+'</span> <b>'+esc(nm)+'</b>'+(det.length?'<div class="mu">'+det.join(" · ")+'</div>':"")+ex+(p[1]=="rodet"?'<div class="mu">Busca-la per aquest nom a MyWhoosh.</div>':"")+'</div>'});
+if(SNAP){(SNAP.acts||[]).filter(function(a){return a.d==s}).forEach(function(a){o+='<div class="ok" style="margin-top:8px">✓ Fet: '+esc(a.type||"activitat")+(a.min?", "+dur(a.min):"")+(a.load!=null?" · TSS "+Math.round(a.load):"")+'</div>'});
+var c=(SNAP.coach||[]).filter(function(x){return x.d==s})[0];if(c&&c.desc)o+='<div class="mu" style="margin-top:8px">'+esc(c.desc).replace(/#|\*\*/g,"").replace(/\n/g,"<br>")+'</div>'}
+var sh=document.getElementById("sh");sh.innerHTML=o;sh.style.display="block"}
+function drawSum(){var el=document.getElementById("sum");if(!el)return;var M=maps();
+var days=Math.ceil((new Date("2027-05-15T12:00:00Z")-new Date(TODAY+"T12:00:00Z"))/864e5);
+var ph=TODAY<"2026-12-21"?["pretemporada","el pla comença el 21 de desembre: mentrestant, rodatges suaus i regularitat."]:TODAY<="2027-01-31"?["fase de Base","toca construir base aeròbica: la constància val més que la intensitat."]:TODAY<="2027-03-14"?["fase de Construcció","pugem la càrrega amb sweet spot i tempo i allarguem l’eixida del cap de setmana."]:TODAY<="2027-04-25"?["fase Específica","les eixides grans són la prioritat: practica l’alimentació, la hidratació i el ritme de la marxa."]:TODAY<="2027-05-15"?["fase d’Afluixar","menys volum i més frescor: ja no cal demostrar res, arriba descansat."]:["post-marxa","marxa feta: toca descansar i gaudir."];
+var wl=SNAP&&SNAP.wellness?SNAP.wellness.filter(function(x){return x.ctl!=null&&x.atl!=null}):[],L=wl[wl.length-1],o=[],z=-1,hrvLow=false,sleepLow=false;
+var ZCM=["Estàs molt fresc, potser fa massa que no carregues: bon moment per a una sessió de qualitat o una eixida llarga.","Arribes fresc: és un bon dia per a una sessió exigent.","Zona neutra: càrrega moderada; per progressar convé afegir una mica d’esforç.","Estàs en plena zona d’entrenament: carregat però assimilant bé. Mantín el pla.","Fatiga molt alta: descans o rodatge molt suau; forçar ara et farà anar enrere."];
+if(L){var tsb=L.ctl-L.atl;z=zi(tsb);
+o.push("<b>Com estàs.</b> Aptitud "+Math.round(L.ctl)+", fatiga "+Math.round(L.atl)+" i forma "+Math.round(tsb)+" ("+ZN[z]+"). "+ZCM[z]);
+var b28=null,t28=iso(new Date(Date.now()-28*864e5));wl.forEach(function(x){if(x.id<=t28)b28=x});if(!b28&&wl.length>14)b28=wl[0];
+var tr="";if(b28){var dd=L.ctl-b28.ctl;tr=dd>=3?"En quatre setmanes l’aptitud ha pujat "+Math.round(dd)+" punts: la base va creixent.":dd<=-3?"En quatre setmanes l’aptitud ha baixat "+Math.round(-dd)+" punts: si no és una setmana de descans prevista, convé recuperar la regularitat.":"L’aptitud es manté estable."}
+if(L.rampRate!=null&&L.rampRate>7)tr+=" Estàs pujant massa de pressa ("+L.rampRate.toFixed(1)+" punts per setmana): vigila.";
+var hb=wl.slice(-29,-1).map(function(x){return x.hrv}).filter(function(v){return v}),rc="";
+if(L.hrv&&hb.length>=10){var hm=hb.reduce(function(a,b){return a+b},0)/hb.length;if(L.hrv<0.85*hm){hrvLow=true;rc+="L’HRV està baixa respecte de la teua mitjana: el cos demana calma. "}else if(L.hrv>1.1*hm)rc+="L’HRV està per damunt de la mitjana: bona recuperació. "}
+var sl=wl.slice(-3).map(function(x){return x.sleepSecs}).filter(function(v){return v});if(sl.length){var sa=sl.reduce(function(a,b){return a+b},0)/sl.length/3600;if(sa<6.5){sleepLow=true;rc+="Dorms poc ("+sa.toFixed(1)+" h de mitjana les últimes nits): és el que més limita la recuperació."}}
+if(tr)o.push("<b>Tendència.</b> "+tr);if(rc)o.push("<b>Recuperació.</b> "+rc.trim())}
+else o.push("<b>Com estàs.</b> Encara no tinc dades de forma: s’actualitzen cada matí o carrega dades.json a mà.");
+if(SNAP){var pl=0,dn=0;for(var k=1;k<=7;k++){var ds=iso(new Date(Date.now()-k*864e5)),it=PLAN.filter(function(p){return p[0]==ds&&(p[1]=="rodet"||p[1]=="llarga"||p[1]=="carretera")});if(it.length){pl++;if(M.ld[ds]>=5)dn++}}
+if(pl)o.push("<b>Setmana.</b> Has fet "+dn+" de "+pl+" sessions previstes. "+(dn<pl?"Les no fetes no es recuperen: continua amb el pla.":"Molt bé, així es construeix la forma."))}
+var td=PLAN.filter(function(p){return p[0]==TODAY&&p[1]!="viatge"}),nm=[],intense=false;
+td.forEach(function(p){var n=p[2],e=M.ev[TODAY];if(e&&p[1]=="rodet")n=String(e.name||"").replace(/^\[[^\]]*\]\s*/,"")||n;nm.push("«"+esc(n)+"»");if(p[1]=="rodet"&&(p[5]=="Sweet Spot"||p[5]=="Tempo"))intense=true});
+var tdy;if(nm.length){tdy="Avui toca "+nm.join(" i ")+".";if(L){if(intense&&(z==4||(hrvLow&&sleepLow)))tdy+=" Amb aquest estat, millor baixar-la a Endurance o descansar.";else if(intense&&z<=1)tdy+=" Estàs fresc: aprofita-ho.";else if(!intense&&z==4)tdy+=" Fes-ho molt suau."}}
+else{var nx=PLAN.filter(function(p){return p[0]>TODAY&&p[1]!="viatge"})[0];tdy="Avui no hi ha sessió"+(nx?"; la propera és «"+esc(nx[2])+"» el "+fdate(nx[0])+".":".")}
+o.push("<b>Avui.</b> "+tdy);
+o.push("<b>Objectiu.</b> "+(days>0?"Queden "+days+" dies per a La 10 Picos. ":"")+"Ara estàs en "+ph[0]+": "+ph[1]);
+el.innerHTML='<h2>Resum de l’entrenador</h2>'+o.map(function(t){return'<p style="margin:6px 0">'+t+'</p>'}).join("")+'<details style="margin-top:8px"><summary class="mu">Què mostren les gràfiques?</summary><div class="mu" style="margin-top:6px"><b>Aptitud (CTL)</b>: càrrega mitjana de les últimes ~6 setmanes; com més alta, més en forma estàs i puja poc a poc. <b>Fatiga (ATL)</b>: càrrega de l’última setmana; puja i baixa de pressa amb cada entrenament. <b>Forma (TSB)</b> = aptitud − fatiga: de −10 a −30 és la zona d’entrenament productiu, per damunt de 5 estàs fresc (ideal per a competir) i per davall de −30 hi ha risc. <b>Progressió setmanal</b>: TSS previst (blau) i real (taronja), i hores d’eixida llarga. Passa el ratolí per damunt de les gràfiques per veure els valors de cada dia; al mòbil, mantín pulsat i mou el dit. Toca un dia del calendari per veure’n el detall.</div></details>'}
 var ZB=[20,5,-10,-30],ZC=["var(--zt)","var(--zf)","var(--zg)","var(--zo)","var(--zr)"],ZN=["Transició","Fresc","Zona grisa","Òptim","Alt risc"];
 function zi(v){return v>20?0:v>5?1:v>-10?2:v>=-30?3:4}
 function drawForm(){var el=document.getElementById("form");if(!SNAP||!SNAP.wellness||!SNAP.wellness.length){el.innerHTML='<h2>Estat de forma</h2><div class="mu">Encara no hi ha dades: carrega dades.json (peu de la pàgina).</div>';return}
 var w=SNAP.wellness.filter(function(x){return x.ctl!=null&&x.atl!=null}).slice(-90),L=w[w.length-1];if(!L){el.innerHTML='<h2>Estat de forma</h2><div class="mu">Sense CTL/ATL.</div>';return}
-var X=720,H=150,mx=1;w.forEach(function(r){mx=Math.max(mx,r.ctl,r.atl)});
+var X=Math.max(200,Math.min(900,cwid("form",30)-RM)),H=150,mx=1;w.forEach(function(r){mx=Math.max(mx,r.ctl,r.atl)});
 var raw=mx*1.05/6,mg=Math.pow(10,Math.floor(Math.log10(raw))),st=[1,2,5,10].map(function(m){return m*mg}).filter(function(s){return s>=raw})[0],hiC=Math.ceil(mx*1.05/st)*st;
 var f=function(v){return 6+(hiC-v)/hiC*H},xs=function(i){return 28+i*(X-28)/Math.max(1,w.length-1)};
 var pl=function(k,c){return'<polyline fill="none" stroke="'+c+'" stroke-width="2" points="'+w.map(function(r,i){return xs(i)+","+f(r[k])}).join(" ")+'"/>'};
@@ -67,27 +133,34 @@ var ticks=ZB.map(function(b){return'<text x="0" y="'+(g(b)+4)+'" font-size="10" 
 var seg="";for(var i=0;i<t.length-1;i++){var v0=t[i],v1=t[i+1],c=[0,1];ZB.forEach(function(b){if((v0-b)*(v1-b)<0)c.push((b-v0)/(v1-v0))});c.sort(function(a,b){return a-b});
 for(var j=0;j<c.length-1;j++){var ta=c[j],tb=c[j+1];if(tb-ta<1e-9)continue;var va=v0+(v1-v0)*ta,vb=v0+(v1-v0)*tb,col=ZC[zi(v0+(v1-v0)*(ta+tb)/2)];
 seg+='<line x1="'+(xs(i)+(xs(i+1)-xs(i))*ta)+'" y1="'+g(va)+'" x2="'+(xs(i)+(xs(i+1)-xs(i))*tb)+'" y2="'+g(vb)+'" stroke="'+col+'" stroke-width="2.5" stroke-linecap="round"/>'}}
+var n=w.length,xe=xs(n-1),pp=two({y:f(L.ctl)},{y:f(L.atl)},H+2);
+var ov1='<g id="e1">'+T(xe,pp[0],Math.round(L.ctl),"var(--fi)","end")+T(xe,pp[1],Math.round(L.atl),"var(--fa)","end")+'</g><g id="h1" display="none"></g>';
+var ov2='<g id="e2">'+T(xe,Math.min(ab(g(tsb)),HT+2),Math.round(tsb),ZC[z],"end")+'</g><g id="h2" display="none"></g>';
+FD={w:w,t:t,xs:xs,f:f,g:g,X:X,n:n,H:H,HT:HT};
 var S=function(l,v){return v==null?"":'<div class="st"><span class="mu">'+l+'</span><b>'+v+'</b></div>'};
 el.innerHTML='<h2>Estat de forma</h2><div class="stats">'+S("Aptitud (CTL)",Math.round(L.ctl))+S("Fatiga (ATL)",Math.round(L.atl))+'<div class="st"><span class="mu">Forma (TSB)</span><b style="color:'+ZC[z]+'">'+Math.round(tsb)+'</b><span class="mu">'+ZN[z]+'</span></div>'+S("HRV",L.hrv!=null?Math.round(L.hrv):null)+S("Pols repòs",L.restingHR!=null?Math.round(L.restingHR):null)+S("Son (h)",L.sleepSecs?(L.sleepSecs/3600).toFixed(1):null)+S("Estrès",L.stress!=null?Math.round(L.stress):null)+'</div>'
-+'<div class="ch"><svg viewBox="0 0 '+(X+90)+' '+(H+14)+'">'+grid+area+pl("ctl","var(--fi)")+pl("atl","var(--fa)")+tags+'</svg></div><div class="leg"><span><i style="background:var(--fi)"></i>Aptitud (CTL)</span><span><i style="background:var(--fa)"></i>Fatiga (ATL)</span></div>'
-+'<h2 style="margin-top:12px">Forma (TSB)</h2><div class="ch"><svg viewBox="0 0 '+(X+90)+' '+(HT+14)+'">'+bands+ticks+seg+'</svg></div><div class="leg"><span><i style="background:var(--zt)"></i>Transició &gt; 20</span><span><i style="background:var(--zf)"></i>Fresc 5 a 20</span><span><i style="background:var(--zg)"></i>Zona grisa −10 a 5</span><span><i style="background:var(--zo)"></i>Òptim −30 a −10</span><span><i style="background:var(--zr)"></i>Alt risc &lt; −30</span></div>'}
++'<div class="ch"><svg viewBox="0 0 '+(X+RM)+' '+(H+14)+'" id="s1">'+grid+area+pl("ctl","var(--fi)")+pl("atl","var(--fa)")+tags+ov1+'</svg></div><div class="leg"><span><i style="background:var(--fi)"></i>Aptitud (CTL)</span><span><i style="background:var(--fa)"></i>Fatiga (ATL)</span></div>'
++'<h2 style="margin-top:12px">Forma (TSB)</h2><div class="ch"><svg viewBox="0 0 '+(X+RM)+' '+(HT+14)+'" id="s2">'+bands+ticks+seg+ov2+'</svg></div><div class="leg"><span><i style="background:var(--zt)"></i>Transició &gt; 20</span><span><i style="background:var(--zf)"></i>Fresc 5 a 20</span><span><i style="background:var(--zg)"></i>Zona grisa −10 a 5</span><span><i style="background:var(--zo)"></i>Òptim −30 a −10</span><span><i style="background:var(--zr)"></i>Alt risc &lt; −30</span></div>';bindHover()}
 function drawCal(){var M=maps(),P={};PLAN.forEach(function(p){(P[p[0]]=P[p[0]]||[]).push(p)});var o="";
 for(var y=2026,mo=11;!(y==2027&&mo==5+1);){var first=new Date(Date.UTC(y,mo,1)),pad=(first.getUTCDay()+6)%7,dim=new Date(Date.UTC(y,mo+1,0)).getUTCDate();
 o+='<div class="mon">'+["gener","febrer","març","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"][mo]+" "+y+'</div><div class="w"><div class="g">'+["Dl","Dm","Dc","Dj","Dv","Ds","Dg"].map(function(x){return'<div class="h">'+x+'</div>'}).join("");
 for(var i=0;i<pad;i++)o+='<div class="d o"></div>';
 for(var d=1;d<=dim;d++){var s=y+"-"+String(mo+1).padStart(2,"0")+"-"+String(d).padStart(2,"0"),cl="d"+(s==TODAY?" t":"")+(s<TODAY?" p":""),inner='<span class="n">'+d+'</span>';
 (P[s]||[]).forEach(function(p){var nm=p[2],aj="";var e=M.ev[s];if(e&&p[1]=="rodet"){nm=String(e.name||"").replace(/^\[[^\]]*\]\s*/,"")||nm;if(/^AJUSTADA/.test(e.desc||""))aj=" ⟳"}
-inner+='<span class="c k-'+p[1]+'" title="'+esc(nm+(p[4]?" · TSS "+p[4]:""))+'">'+esc(nm)+aj+'</span>'});
+inner+='<span class="c k-'+p[1]+'" title="'+esc(nm+(p[4]?" · TSS "+p[4]:""))+'"><span class="cf">'+esc(nm)+aj+'</span><span class="cs">'+(aj?"⟳":shortLbl(p))+'</span></span>'});
 if(M.ld[s])inner+='<span class="ok">✓ '+Math.round(M.ld[s])+'</span>';
-o+='<div class="'+cl+'">'+inner+'</div>'}
+o+='<div class="'+cl+'" data-d="'+s+'">'+inner+'</div>'}
 o+='</div></div>';mo++;if(mo>11){mo=0;y++}}
 document.getElementById("cal").innerHTML=o}
 function render(){var days=Math.ceil((new Date("2027-05-15T12:00:00Z")-new Date(TODAY+"T12:00:00Z"))/864e5);
 document.getElementById("sub").textContent="Dissabte 15 de maig de 2027 · Onda · 155,5 km i +3409 m · FTP 222 W · "+(days>0?"queden "+days+" dies":"")
 ;document.getElementById("gen").textContent=SNAP&&SNAP.generat?"(dades del "+SNAP.generat.slice(0,10)+")":"";
 document.getElementById("lg").innerHTML=Object.keys(KL).map(function(k){return'<span><i class="k-'+k+'"></i>'+KL[k]+'</span>'}).join("")+'<span>⟳ ajustada · ✓ TSS fet</span>';
-drawForm();drawWeeks();drawCal()}
+drawSum();drawForm();drawWeeks();drawCal()}
 document.getElementById("f").onchange=function(ev){var f=ev.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{SNAP=JSON.parse(r.result);try{localStorage.setItem("snap",r.result)}catch(e){}}catch(e){alert("Fitxer no vàlid")}render()};r.readAsText(f)};
+document.getElementById("cal").addEventListener("click",function(e){var t=e.target&&e.target.closest?e.target.closest("[data-d]"):null;if(t)showDay(t.getAttribute("data-d"))});
+document.getElementById("sh").addEventListener("click",function(e){if(e.target&&e.target.id=="shx")this.style.display="none"});
+if(typeof window!=="undefined"&&window.addEventListener){var rt=null;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){drawForm();drawWeeks()},200)})}
 render();
 try{fetch("dades.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){if(j&&j.wellness){SNAP=j;try{localStorage.setItem("snap",JSON.stringify(j))}catch(e){}render()}}).catch(function(){})}catch(e){}
 </script></body></html>
