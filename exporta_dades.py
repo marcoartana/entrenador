@@ -10,7 +10,8 @@ T = base64.b64encode(f"API_KEY:{K}".encode()).decode()
 
 
 def get(path):
-    r = urllib.request.Request("https://intervals.icu/api/v1" + path, headers={"Authorization": "Basic " + T})
+    r = urllib.request.Request("https://intervals.icu/api/v1" + path, headers={"Authorization": "Basic " + T,
+                                                                  "User-Agent": "Mozilla/5.0 (compatible; entrenador-virtual/1.0)"})
     with urllib.request.urlopen(r, timeout=30) as f:
         return json.loads(f.read())
 

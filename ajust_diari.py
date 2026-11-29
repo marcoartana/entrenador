@@ -55,7 +55,8 @@ def api(method, path, key, payload=None):
         BASE + path,
         data=json.dumps(payload).encode() if payload is not None else None,
         method=method,
-        headers={"Authorization": f"Basic {token}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Basic {token}", "Content-Type": "application/json",
+                 "User-Agent": "Mozilla/5.0 (compatible; entrenador-virtual/1.0)"},
     )
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
