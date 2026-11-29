@@ -1,0 +1,23 @@
+name: Carregar pla
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Escriure de veres a Intervals.icu? (true o false)"
+        default: "false"
+
+jobs:
+  carrega:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Carregar pla
+        env:
+          ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
+          ICU_API_KEY: ${{ secrets.ICU_API_KEY }}
+        run: |
+          if [ "${{ inputs.apply }}" = "true" ]; then python carrega_pla_intervals.py --apply; else python carrega_pla_intervals.py; fi
