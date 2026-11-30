@@ -4,7 +4,11 @@ name: Entrenador diari
 on:
   schedule:
     - cron: "30 5 * * *"   # 05:30 UTC = 06:30 hivern / 07:30 estiu a Madrid
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      ajust:
+        description: "Executar també l'ajust de l'entrenador? (true o false)"
+        default: "true"
 
 permissions:
   contents: read
@@ -27,6 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Ajust diari (--apply escriu a Intervals.icu; lleva-ho per a només informe)
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.ajust != 'false' }}
         env:
           ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
           ICU_API_KEY: ${{ secrets.ICU_API_KEY }}
