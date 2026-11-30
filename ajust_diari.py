@@ -185,7 +185,7 @@ def decide(today_event, points, reasons, catalog):
     p = parse_session(today_event)
     if p["ajustada"]:
         return {"action": "none", "text": "La sessió d'avui ja estava ajustada."}
-    fixed = p["label"] in ("TEST FTP", "LA MARXA", "Viatge/boda")
+    fixed = p["label"] in ("TEST FTP", "LA MARXA", "Dia lliure", "Viatge/boda")
     if fixed:
         if points >= 2:
             return {"action": "note",
@@ -236,6 +236,8 @@ def main():
     pts += ypts
     why += ywhy
     dec = decide(by_day.get(d(0)), pts, why, catalog)
+    if load_by_day(acts).get(d(0), 0) >= 5 and dec["action"] in ("swap", "rest", "note"):
+        dec = {"action": "keep", "text": "Avui ja has entrenat: res a ajustar."}
 
     lines = [f"# Entrenador · {today.isoformat()}", ""]
     lines += ["**Estat:** " + (" · ".join(info) if info else "sense dades")]

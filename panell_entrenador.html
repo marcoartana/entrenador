@@ -27,13 +27,20 @@ h1{font-size:20px;margin:4px 0}h2{font-size:15px;margin:0 0 8px}.mu{color:var(--
 @media (max-width:640px){main{padding:10px}.card{padding:10px}.d{min-height:50px;padding:2px;font-size:10px}.cf{display:none}.cs{display:inline}.c{text-align:center;font-size:10px;padding:1px 0}.n{font-size:10px}.leg span{margin-right:8px}}
 button,input{font:inherit}.btn{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:6px 10px;border-radius:8px;cursor:pointer}
 </style></head><body><main>
-<h1>Camí a La 10 Picos</h1>
-<div class="mu" id="sub"></div>
+<div style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><h1>Camí a La 10 Picos</h1><button class="btn" id="rf">↻ Actualitza ara</button></div>
+<div class="mu" id="sub"></div><div class="mu" id="rfs"></div>
 <div class="card" id="sum"></div>
 <div class="card" id="form"></div>
 <div class="card"><h2>Progressió setmanal</h2><div class="ch" id="wk"></div></div>
 <div class="card"><h2>Calendari</h2><div class="leg" id="lg"></div><div id="cal"></div></div>
-<div class="card mu">Dades: <input type="file" id="f" accept=".json"> <span id="gen"></span><br>S’actualitza sola cada matí quan la pàgina està a GitHub Pages. Si no es veuen dades, carrega <b>dades.json</b> a mà.</div>
+<div class="card mu">Dades: <input type="file" id="f" accept=".json"> <span id="gen"></span><br>S’actualitza sola cada matí quan la pàgina està a GitHub Pages. Si no es veuen dades, carrega <b>dades.json</b> a mà.</div><details class="card mu" id="cfg"><summary>Connexió per al botó «Actualitza ara»</summary><div style="margin-top:8px">
+Desa una d’aquestes dues opcions. Es guarden <b>només en aquest dispositiu</b>; a cada dispositiu cal fer-ho una vegada.<br>
+<b>A) Clau d’Intervals.icu</b> (Settings → Developer Settings): llig les dades al moment, si el navegador ho permet.<br>
+<input id="iid" placeholder="ID d’atleta (opcional)" size="18" autocomplete="off"> <input id="ikey" type="password" placeholder="Clau API" size="24" autocomplete="off"><br>
+<b>B) Token de GitHub</b> (només per a aquest repositori, permís Actions: lectura i escriptura): dispara l’actualització a GitHub i espera 1-2 min.<br>
+<input id="ght" type="password" placeholder="Token de GitHub" size="30" autocomplete="off"><br>
+<button class="btn" id="isv">Desa</button> <button class="btn" id="ide">Esborra-ho tot</button><div id="ist"></div>
+<div style="margin-top:6px">Alternativa sense res desat: <a id="gh" target="_blank" rel="noopener">obri l’actualització a GitHub</a> (prem <b>Run workflow</b>).</div></div></details>
 </main>
 <div id="sh"></div>
 <script>
@@ -158,9 +165,48 @@ document.getElementById("sub").textContent="Dissabte 15 de maig de 2027 · Onda 
 document.getElementById("lg").innerHTML=Object.keys(KL).map(function(k){return'<span><i class="k-'+k+'"></i>'+KL[k]+'</span>'}).join("")+'<span>⟳ ajustada · ✓ TSS fet</span>';
 drawSum();drawForm();drawWeeks();drawCal()}
 document.getElementById("f").onchange=function(ev){var f=ev.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{SNAP=JSON.parse(r.result);try{localStorage.setItem("snap",r.result)}catch(e){}}catch(e){alert("Fitxer no vàlid")}render()};r.readAsText(f)};
+function pad2(n){return n<10?"0"+n:""+n}
+function ld(n){var d=new Date(Date.now()+n*864e5);return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())}
+function say(t){document.getElementById("rfs").textContent=t}
+function hhmm(){var t=new Date();return pad2(t.getHours())+":"+pad2(t.getMinutes())}
+function cfgSt(){var e=document.getElementById("ist");if(e)e.textContent="Clau d’Intervals.icu: "+(localStorage.getItem("icu_key")?"desada":"no")+" · Token de GitHub: "+(localStorage.getItem("gh_tok")?"desat":"no");var i=document.getElementById("iid");if(i&&!i.value)i.value=localStorage.getItem("icu_id")||""}
+async function icu(p,id,k){var r=await fetch("https://intervals.icu/api/v1/athlete/"+id+p,{headers:{Authorization:"Basic "+btoa("API_KEY:"+k)}});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
+async function direct(){var id=localStorage.getItem("icu_id")||"0",k=localStorage.getItem("icu_key");
+var r=await Promise.all([icu("/wellness?oldest="+ld(-120)+"&newest="+ld(0),id,k),icu("/activities?oldest="+ld(-120)+"&newest="+ld(0),id,k),icu("/events?oldest=2026-12-01&newest=2027-05-31",id,k),icu("/events?oldest="+ld(-30)+"&newest="+ld(0),id,k)]);
+var wf=["id","ctl","atl","rampRate","hrv","restingHR","sleepSecs","stress"],dd=function(e){return(e.start_date_local||"").slice(0,10)};
+var s={generat:new Date().toISOString(),
+wellness:r[0].map(function(w){var o={};wf.forEach(function(f){o[f]=w[f]==null?null:w[f]});return o}),
+acts:r[1].map(function(a){return{d:dd(a),type:a.type,load:a.icu_training_load,min:Math.round((a.moving_time||0)/60)}}),
+ev:r[2].filter(function(e){return String(e.external_id||"").indexOf("10picos-")==0&&!/Viatge|Boda|No disponible/.test(e.name||"")}).map(function(e){return{d:dd(e),name:e.name,desc:e.description}}),
+coach:r[3].filter(function(e){return String(e.external_id||"").indexOf("coach-")==0}).map(function(e){return{d:dd(e),name:e.name,desc:e.description}})};
+SNAP=s;try{localStorage.setItem("snap",JSON.stringify(s))}catch(e){}render();
+say("Actualitzat a les "+hhmm()+". Si no veus l’últim entrenament, espera uns minuts que Garmin/MyWhoosh el sincronitzen amb Intervals.icu i torna a prémer.")}
+async function viaGH(){var tok=localStorage.getItem("gh_tok"),m=(location.hostname||"").match(/^(.+)\.github\.io$/),rp=(location.pathname||"").split("/")[1];
+if(!m||!rp)throw new Error("cal obrir la pàgina de github.io");
+var prev=(SNAP&&SNAP.generat)||"",t0=Date.now();
+var r=await fetch("https://api.github.com/repos/"+m[1]+"/"+rp+"/actions/workflows/entrenador.yml/dispatches",{method:"POST",headers:{Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},body:JSON.stringify({ref:"main",inputs:{ajust:"false"}})});
+if(r.status!=204)throw new Error("GitHub HTTP "+r.status);
+say("Ordre enviada a GitHub. Esperant les dades noves (1-2 min)…");
+for(var i=0;i<40;i++){await new Promise(function(ok){setTimeout(ok,8000)});
+try{var q=await fetch("dades.json?t="+Date.now(),{cache:"no-store"});if(q.ok){var j=await q.json();if(j&&j.wellness&&String(j.generat)>prev){SNAP=j;try{localStorage.setItem("snap",JSON.stringify(j))}catch(e){}render();say("Actualitzat a les "+hhmm()+". Si no veus l’últim entrenament, espera uns minuts que Garmin/MyWhoosh el sincronitzen i torna a prémer.");return}}}catch(e){}
+say("Esperant les dades noves… ("+Math.round((Date.now()-t0)/1000)+" s)")}
+throw new Error("temps esgotat: mira la pestanya Actions de GitHub")}
+async function refresh(){var k=localStorage.getItem("icu_key"),gt=localStorage.getItem("gh_tok"),b=document.getElementById("rf");
+if(!k&&!gt){say("Primer cal desar una clau o un token (al final de la pàgina).");document.getElementById("cfg").open=true;return}
+b.disabled=true;say("Actualitzant…");
+try{if(k){try{await direct()}catch(e){if(gt&&e&&e.name=="TypeError")await viaGH();else throw e}}else await viaGH()}
+catch(e){say("No s’ha pogut actualitzar ("+(e&&e.message?e.message:"error")+"). Revisa la clau o el token, o usa l’alternativa del final de la pàgina.");document.getElementById("cfg").open=true}
+b.disabled=false}
+document.getElementById("rf").onclick=refresh;
+document.getElementById("isv").onclick=function(){var i=document.getElementById("iid").value.trim(),k=document.getElementById("ikey").value.trim(),g=document.getElementById("ght").value.trim();
+try{if(k){localStorage.setItem("icu_key",k);if(i)localStorage.setItem("icu_id",i);else localStorage.removeItem("icu_id")}if(g)localStorage.setItem("gh_tok",g)}catch(e){}
+document.getElementById("ikey").value="";document.getElementById("ght").value="";cfgSt();say("Desat. Ja pots prémer «Actualitza ara».")};
+document.getElementById("ide").onclick=function(){try{["icu_key","icu_id","gh_tok"].forEach(function(x){localStorage.removeItem(x)})}catch(e){}document.getElementById("iid").value="";cfgSt();say("Esborrat d’aquest dispositiu.")};
+(function(){var g=document.getElementById("gh"),m=(location.hostname||"").match(/^(.+)\.github\.io$/),rp=(location.pathname||"").split("/")[1];if(m&&rp)g.href="https://github.com/"+m[1]+"/"+rp+"/actions/workflows/entrenador.yml";else g.removeAttribute("href")})();
+cfgSt();
 document.getElementById("cal").addEventListener("click",function(e){var t=e.target&&e.target.closest?e.target.closest("[data-d]"):null;if(t)showDay(t.getAttribute("data-d"))});
 document.getElementById("sh").addEventListener("click",function(e){if(e.target&&e.target.id=="shx")this.style.display="none"});
 if(typeof window!=="undefined"&&window.addEventListener){var rt=null;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){drawForm();drawWeeks()},200)})}
 render();
-try{fetch("dades.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){if(j&&j.wellness){SNAP=j;try{localStorage.setItem("snap",JSON.stringify(j))}catch(e){}render()}}).catch(function(){})}catch(e){}
+try{fetch("dades.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){if(j&&j.wellness&&(!SNAP||!SNAP.generat||j.generat>SNAP.generat)){SNAP=j;try{localStorage.setItem("snap",JSON.stringify(j))}catch(e){}render()}}).catch(function(){})}catch(e){}
 </script></body></html>
