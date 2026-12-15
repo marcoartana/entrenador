@@ -1,7 +1,7 @@
 """Esborra d'Intervals.icu les notes del pla (external_id 10picos-...) que ja no
 són a pla_10picos.json. Només toca el futur. Per defecte NOMÉS informa;
 amb --apply esborra de veritat."""
-import base64, json, os, sys, urllib.request
+import base64, json, os, sys, urllib.error, urllib.request
 from datetime import date
 
 BASE = "https://intervals.icu/api/v1/athlete/{}"
@@ -24,12 +24,22 @@ def sobrants(events, ids_esperats, avui):
 
 
 def api(path, metode="GET"):
-    atleta, clau = os.environ["ICU_ATHLETE_ID"], os.environ["ICU_API_KEY"]
-    req = urllib.request.Request(BASE.format(atleta) + path, method=metode)
+    atleta = os.environ["ICU_ATHLETE_ID"].strip()
+    clau = os.environ["ICU_API_KEY"].strip()
+    if atleta.isdigit():  # Intervals.icu espera "i123456"
+        atleta = "i" + atleta
+    url = BASE.format(atleta) + path
+    req = urllib.request.Request(url, method=metode)
     token = base64.b64encode(f"API_KEY:{clau}".encode()).decode()
     req.add_header("Authorization", "Basic " + token)
-    with urllib.request.urlopen(req) as r:
-        txt = r.read().decode()
+    req.add_header("User-Agent", "entrenador-10picos/1.0")
+    req.add_header("Accept", "application/json")
+    try:
+        with urllib.request.urlopen(req) as r:
+            txt = r.read().decode()
+    except urllib.error.HTTPError as e:
+        cos = e.read().decode(errors="replace")[:300]
+        sys.exit(f"ERROR HTTP {e.code} en {metode} {url}\nResposta: {cos}")
     return json.loads(txt) if txt else None
 
 
