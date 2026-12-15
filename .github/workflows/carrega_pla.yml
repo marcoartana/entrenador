@@ -25,7 +25,7 @@ jobs:
         env:
           ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
           ICU_API_KEY: ${{ secrets.ICU_API_KEY }}
-        run: python carrega_pla_intervals.py
+        run: python carrega_pla_intervals.py --apply
       - name: Esborrar notes velles del pla
         env:
           ICU_ATHLETE_ID: ${{ secrets.ICU_ATHLETE_ID }}
