@@ -7,15 +7,24 @@
  },
  {
   "date": "2026-12-21",
-  "name": "Zone 2 Steady State",
-  "kind": "rodet",
-  "minutes": 60,
-  "folder": "Endurance",
-  "duration": "01:00:00",
-  "tss": 44
+  "name": "Carretera 1 h 30 Z2 suau (alt.: 90 Minute Endurance)",
+  "kind": "carretera",
+  "minutes": 90
  },
  {
   "date": "2026-12-23",
+  "name": "Eixida llarga",
+  "kind": "llarga",
+  "minutes": 150
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Carretera 1 h 15 Z2 molt suau (alt.: Zone 2 Endurance #2)",
+  "kind": "carretera",
+  "minutes": 75
+ },
+ {
+  "date": "2026-12-25",
   "name": "Sweetspot #1",
   "kind": "rodet",
   "minutes": 50,
@@ -24,28 +33,25 @@
   "tss": 46
  },
  {
-  "date": "2026-12-25",
-  "name": "Zone 2 Endurance #2",
-  "kind": "rodet",
-  "minutes": 60,
-  "folder": "Endurance",
-  "duration": "01:00:00",
-  "tss": 46
+  "date": "2026-12-26",
+  "name": "Boda",
+  "kind": "viatge",
+  "minutes": 0
  },
  {
-  "date": "2026-12-26",
-  "name": "Eixida llarga",
-  "kind": "llarga",
-  "minutes": 120
+  "date": "2026-12-27",
+  "name": "Opcional: Base Miles #1",
+  "kind": "rodet",
+  "minutes": 42,
+  "folder": "Endurance",
+  "duration": "42:00",
+  "tss": 31
  },
  {
   "date": "2026-12-28",
-  "name": "The Long View",
-  "kind": "rodet",
-  "minutes": 60,
-  "folder": "Endurance",
-  "duration": "01:00:00",
-  "tss": 43
+  "name": "Carretera 1 h 30 Z2 (alt.: Endurance #8)",
+  "kind": "carretera",
+  "minutes": 90
  },
  {
   "date": "2026-12-30",
@@ -55,6 +61,12 @@
   "folder": "Sweet Spot",
   "duration": "55:00",
   "tss": 53
+ },
+ {
+  "date": "2026-12-31",
+  "name": "Carretera 1 h Z2 suau (alt.: Zone 2 Endurance #1)",
+  "kind": "carretera",
+  "minutes": 60
  },
  {
   "date": "2027-01-01",
@@ -526,9 +538,9 @@
  },
  {
   "date": "2027-04-10",
-  "name": "SORTIDA GRAN 5 h 30, 110-130 km, ~2000 m",
+  "name": "SORTIDA GRAN 100-120 km, ~2000 m",
   "kind": "llarga",
-  "minutes": 330
+  "minutes": 300
  },
  {
   "date": "2027-04-12",
@@ -583,9 +595,9 @@
  },
  {
   "date": "2027-04-24",
-  "name": "SORTIDA GRAN 6 h - 6 h 30, sectors B+C",
+  "name": "SORTIDA GRAN 5 h 30 - 6 h, sectors B+C",
   "kind": "llarga",
-  "minutes": 360
+  "minutes": 330
  },
  {
   "date": "2027-04-26",
@@ -670,7 +682,7 @@
  },
  {
   "date": "2027-05-15",
-  "name": "LA MARXA 155,5 km, +3409 m",
+  "name": "LA MARXA 134,7 km, +3300 m",
   "kind": "marxa",
   "minutes": 0
  }
